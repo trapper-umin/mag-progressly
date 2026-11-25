@@ -1,0 +1,24 @@
+SET
+== 1. Постановка задачи генерации сводки
+INSERT 0 1
+== 2. Повторный запрос за тот же период: вторая задача не создаётся
+INSERT 0 0
+       kind       | status | count 
+------------------+--------+-------
+ GENERATE_SUMMARY | QUEUED |     1
+(1 строка)
+
+== 3. Worker забирает задачу (FOR UPDATE SKIP LOCKED)
+       kind       | status  | attempts 
+------------------+---------+----------
+ GENERATE_SUMMARY | RUNNING |        1
+(1 строка)
+
+UPDATE 1
+== 4. Magic link со сроком больше 15 минут отклоняется (ожидаемая ошибка)
+ОШИБКА:  новая строка в отношении "login_token" нарушает ограничение-проверку "login_token_check"
+ПОДРОБНОСТИ:  Ошибочная строка содержит (aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, a@example.com, 2026-11-22 21:12:29.082279+03, 2026-11-22 22:12:29.082279+03, null).
+INSERT 0 1
+== 5. Однократность: первый UPDATE меняет 1 строку, второй — 0
+UPDATE 1
+UPDATE 0

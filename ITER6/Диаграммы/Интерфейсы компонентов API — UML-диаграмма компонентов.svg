@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4420 2580" width="4420" height="2580" font-family="Manrope, Helvetica Neue, Arial, sans-serif">
+<rect x="16" y="16" width="4388" height="2548" fill="none" stroke="#0D0D10" stroke-width="2"/>
+<path d="M16 16 H589 V46 L573 62 H16 Z" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="32" y="47" font-size="22" font-weight="700" fill="#0D0D10">cmp Интерфейсы компонентов API-приложения</text>
+<rect x="100" y="310" width="4040" height="1720" fill="#FBFBF8" stroke="#0D0D10" stroke-width="2.8"/>
+<rect x="4092" y="326" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="4084" y="330" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="4084" y="340" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="128" y="350" text-anchor="start" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«subsystem»</text>
+<text x="128" y="384" text-anchor="start" font-size="28" font-weight="700" fill="#0D0D10">API-приложение</text>
+<line x1="1270.0" y1="298" x2="1270.0" y2="262.5" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="1270.0" y1="199.0" x2="1270.0" y2="226.5" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M1248.0 248.5 A22 22 0 0 1 1292.0 248.5" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="1270.0" cy="248.5" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M1270 322 L1270 426" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M1261.3 408.0 L1270.0 426.0 L1278.7 408.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3570 198 L3570 298" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3561.3 280.0 L3570.0 298.0 L3578.7 280.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3570 322 L3570 776" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M3561.3 758.0 L3570.0 776.0 L3578.7 758.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520 574 L520 776" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M511.3 758.0 L520.0 776.0 L528.7 758.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1270 574 L1270 776" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M1261.3 758.0 L1270.0 776.0 L1278.7 758.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2020 574 L2020 776" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M2011.3 758.0 L2020.0 776.0 L2028.7 758.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2320 500 L2770 500 L2770 776" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M2761.3 758.0 L2770.0 776.0 L2778.7 758.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="520.0" y1="1186.0" x2="520.0" y2="1069.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="520.0" y1="924.0" x2="520.0" y2="1033.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M498.0 1055.0 A22 22 0 0 1 542.0 1055.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="520.0" cy="1055.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="1270.0" y1="1186.0" x2="1270.0" y2="1069.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="1270.0" y1="924.0" x2="1270.0" y2="1033.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M1248.0 1055.0 A22 22 0 0 1 1292.0 1055.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="1270.0" cy="1055.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="2020.0" y1="1186.0" x2="2020.0" y2="1069.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="2020.0" y1="924.0" x2="2020.0" y2="1033.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M1998.0 1055.0 A22 22 0 0 1 2042.0 1055.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="2020.0" cy="1055.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="2770.0" y1="1186.0" x2="2770.0" y2="1069.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="2770.0" y1="924.0" x2="2770.0" y2="1033.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M2748.0 1055.0 A22 22 0 0 1 2792.0 1055.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="2770.0" cy="1055.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M220 530 L160 530 L160 1055 L506 1055" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M488.0 1063.7 L506.0 1055.0 L488.0 1046.3" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3290 890 L3140 890 L3140 1055 L2784 1055" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M2802.0 1046.3 L2784.0 1055.0 L2802.0 1063.7" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1550.0" y1="1220.0" x2="1631.0" y2="1220.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="1740.0" y1="1220.0" x2="1667.0" y2="1220.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M1645.0 1198.0 A22 22 0 0 1 1645.0 1242.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="1645.0" cy="1220.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="2490.0" y1="1220.0" x2="2409.0" y2="1220.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="2300.0" y1="1220.0" x2="2373.0" y2="1220.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M2395.0 1198.0 A22 22 0 0 0 2395.0 1242.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="2395.0" cy="1220.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M1470 1186 L1470 1110 L2395 1110 L2395 1206" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M2386.3 1188.0 L2395.0 1206.0 L2403.7 1188.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400.0" y1="1646.0" x2="400.0" y2="1504.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="400.0" y1="1334.0" x2="400.0" y2="1468.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M378.0 1490.0 A22 22 0 0 1 422.0 1490.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="400.0" cy="1490.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="1150.0" y1="1646.0" x2="1150.0" y2="1504.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="1150.0" y1="1334.0" x2="1150.0" y2="1468.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M1128.0 1490.0 A22 22 0 0 1 1172.0 1490.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="1150.0" cy="1490.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="1900.0" y1="1646.0" x2="1900.0" y2="1504.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="1900.0" y1="1334.0" x2="1900.0" y2="1468.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M1878.0 1490.0 A22 22 0 0 1 1922.0 1490.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="1900.0" cy="1490.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="2650.0" y1="1646.0" x2="2650.0" y2="1504.0" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="2650.0" y1="1334.0" x2="2650.0" y2="1468.0" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M2628.0 1490.0 A22 22 0 0 1 2672.0 1490.0" fill="none" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="2650.0" cy="1490.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<line x1="3290.0" y1="1680.0" x2="3250.0" y2="1680.0" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="3236.0" cy="1680.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M3050 1310 L3175 1310 L3175 1680 L3222 1680" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3204.0 1688.7 L3222.0 1680.0 L3204.0 1671.3" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="3570.0" y1="1334.0" x2="3570.0" y2="1380.0" stroke="#0D0D10" stroke-width="2.4"/>
+<circle cx="3570.0" cy="1394.0" r="14" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M720 1334 V1585" fill="none" stroke="#3452FF" stroke-width="2.4" stroke-dasharray="12 8"/>
+<path d="M1470 1334 V1585" fill="none" stroke="#3452FF" stroke-width="2.4" stroke-dasharray="12 8"/>
+<path d="M2220 1334 V1585" fill="none" stroke="#3452FF" stroke-width="2.4" stroke-dasharray="12 8"/>
+<path d="M2970 1334 V1585" fill="none" stroke="#3452FF" stroke-width="2.4" stroke-dasharray="12 8"/>
+<path d="M720 1585 L3570 1585 L3570 1408" fill="none" stroke="#3452FF" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3578.7 1426.0 L3570.0 1408.0 L3561.3 1426.0" fill="none" stroke="#3452FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520 1794 L520 2180 L1300 2180 L1300 2321" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M1291.3 2303.0 L1300.0 2321.0 L1308.7 2303.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1270 1794 L1270 2110 L1600 2110 L1600 2321" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M1591.3 2303.0 L1600.0 2321.0 L1608.7 2303.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2020 1794 L2000 2321" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M1992.0 2302.7 L2000.0 2321.0 L2009.4 2303.3" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2770 1794 L2770 2110 L2500 2110 L2500 2321" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M2491.3 2303.0 L2500.0 2321.0 L2508.7 2303.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3850 1260 L4200 1260 L4200 2370 L3050 2370" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3068.0 2361.3 L3050.0 2370.0 L3068.0 2378.7" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3850 1740 L4310 1740 L4310 150 L3810 150" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3828.0 141.3 L3810.0 150.0 L3828.0 158.7" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750 2370 L950 2370" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M932.0 2378.7 L950.0 2370.0 L932.0 2361.3" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1030" y="101" width="480" height="98" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="1464.0" y="115.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="1456.0" y="119.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="1456.0" y="129.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="1270" y="137" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«component»</text>
+<text x="1270" y="171" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">Веб-клиент</text>
+<rect x="3330" y="102" width="480" height="96" fill="#F1F1EC" stroke="#0D0D10" stroke-width="2.6"/>
+<g stroke="#0D0D10" stroke-width="2" fill="none"><circle cx="3776.0" cy="120.0" r="6" fill="#fff"/><path d="M3776.0 126.0 V140.0 M3767.0 131.0 H3785.0 M3776.0 140.0 L3769.0 150.0 M3776.0 140.0 L3783.0 150.0"/></g>
+<text x="3570" y="138" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«actor»</text>
+<text x="3570" y="172" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">YooKassa</text>
+<rect x="220" y="426" width="2100" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="2274.0" y="440.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2266.0" y="444.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2266.0" y="454.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="1270" y="462" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«component»</text>
+<text x="1270" y="496" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">SessionAuthFilter</text>
+<line x1="220" y1="518" x2="2320" y2="518" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="1270" y="548" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">cookie → SHA-256 токена → UserPrincipal; роли USER, ADMIN; 401 Problem</text>
+<rect x="240" y="776" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="754.0" y="790.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="746.0" y="794.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="746.0" y="804.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="520" y="812" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«controller»</text>
+<text x="520" y="846" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">AuthController</text>
+<line x1="240" y1="868" x2="800" y2="868" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="520" y="898" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">/auth/*, /sessions, /me</text>
+<rect x="990" y="776" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="1504.0" y="790.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="1496.0" y="794.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="1496.0" y="804.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="1270" y="812" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«controller»</text>
+<text x="1270" y="846" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">TrackerController</text>
+<line x1="990" y1="868" x2="1550" y2="868" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="1270" y="898" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">/trackers, /entries/{date}, /progress</text>
+<rect x="1740" y="776" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="2254.0" y="790.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2246.0" y="794.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2246.0" y="804.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2020" y="812" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«controller»</text>
+<text x="2020" y="846" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">SummaryController</text>
+<line x1="1740" y1="868" x2="2300" y2="868" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="2020" y="898" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">/summaries, /summary-jobs</text>
+<rect x="2490" y="776" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="3004.0" y="790.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2996.0" y="794.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2996.0" y="804.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2770" y="812" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«controller»</text>
+<text x="2770" y="846" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">BillingController</text>
+<line x1="2490" y1="868" x2="3050" y2="868" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="2770" y="898" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">/tariffs, /subscription, /payments</text>
+<rect x="3290" y="776" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="3804.0" y="790.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="3796.0" y="794.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="3796.0" y="804.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="3570" y="812" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«controller»</text>
+<text x="3570" y="846" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">YooKassaWebhook</text>
+<line x1="3290" y1="868" x2="3850" y2="868" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="3570" y="898" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">/webhooks/yookassa, без сессии</text>
+<rect x="240" y="1186" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="754.0" y="1200.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="746.0" y="1204.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="746.0" y="1214.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="520" y="1222" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«service»</text>
+<text x="520" y="1256" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">SessionServiceImpl</text>
+<line x1="240" y1="1278" x2="800" y2="1278" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="520" y="1308" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">identity: вход, magic link, сессии</text>
+<rect x="990" y="1186" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="1504.0" y="1200.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="1496.0" y="1204.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="1496.0" y="1214.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="1270" y="1222" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«service»</text>
+<text x="1270" y="1256" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">TrackerServiceImpl</text>
+<line x1="990" y1="1278" x2="1550" y2="1278" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="1270" y="1308" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">tracking: запись, стрик, цели</text>
+<rect x="1740" y="1186" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="2254.0" y="1200.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2246.0" y="1204.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2246.0" y="1214.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2020" y="1222" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«service»</text>
+<text x="2020" y="1256" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">AnalyticsServiceImpl</text>
+<line x1="1740" y1="1278" x2="2300" y2="1278" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="2020" y="1308" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">analytics: сводки, JobHandler</text>
+<rect x="2490" y="1186" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="3004.0" y="1200.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2996.0" y="1204.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2996.0" y="1214.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2770" y="1222" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«service»</text>
+<text x="2770" y="1256" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">BillingServiceImpl</text>
+<line x1="2490" y1="1278" x2="3050" y2="1278" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="2770" y="1308" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">billing: тарифы, платежи, лимиты</text>
+<rect x="3290" y="1186" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="3804.0" y="1200.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="3796.0" y="1204.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="3796.0" y="1214.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="3570" y="1222" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«service»</text>
+<text x="3570" y="1256" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">JdbcJobQueue</text>
+<line x1="3290" y1="1278" x2="3850" y2="1278" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="3570" y="1308" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">shared: транзакционная очередь</text>
+<rect x="240" y="1646" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="754.0" y="1660.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="746.0" y="1664.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="746.0" y="1674.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="520" y="1682" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«adapter»</text>
+<text x="520" y="1716" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">JpaIdentityStore</text>
+<line x1="240" y1="1738" x2="800" y2="1738" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="520" y="1768" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">app_user, user_session, login_token</text>
+<rect x="990" y="1646" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="1504.0" y="1660.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="1496.0" y="1664.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="1496.0" y="1674.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="1270" y="1682" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«adapter»</text>
+<text x="1270" y="1716" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">JpaTrackerStore</text>
+<line x1="990" y1="1738" x2="1550" y2="1738" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="1270" y="1768" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">tracker, entry, field_value, streak, goal</text>
+<rect x="1740" y="1646" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="2254.0" y="1660.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2246.0" y="1664.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2246.0" y="1674.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2020" y="1682" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«adapter»</text>
+<text x="2020" y="1716" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">JpaSummaryStore</text>
+<line x1="1740" y1="1738" x2="2300" y2="1738" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="2020" y="1768" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">ai_summary</text>
+<rect x="2490" y="1646" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="3004.0" y="1660.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2996.0" y="1664.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2996.0" y="1674.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2770" y="1682" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«adapter»</text>
+<text x="2770" y="1716" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">JpaBillingStore</text>
+<line x1="2490" y1="1738" x2="3050" y2="1738" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="2770" y="1768" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">subscription, payment</text>
+<rect x="3290" y="1646" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="3804.0" y="1660.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="3796.0" y="1664.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="3796.0" y="1674.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="3570" y="1682" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«adapter»</text>
+<text x="3570" y="1716" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">YooKassaGateway</text>
+<line x1="3290" y1="1738" x2="3850" y2="1738" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="3570" y="1768" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">REST-клиент, Resilience4j</text>
+<rect x="950" y="2321" width="2100" height="98" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="3004.0" y="2335.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2996.0" y="2339.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="2996.0" y="2349.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2000" y="2357" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«executionEnvironment»</text>
+<text x="2000" y="2391" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">PostgreSQL 17</text>
+<rect x="190" y="2296" width="560" height="148" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<rect x="704.0" y="2310.0" width="30" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="696.0" y="2314.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<rect x="696.0" y="2324.0" width="16" height="6" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="470" y="2332" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«component»</text>
+<text x="470" y="2366" text-anchor="middle" font-size="26" font-weight="700" fill="#0D0D10">Фоновый обработчик</text>
+<line x1="190" y1="2388" x2="750" y2="2388" stroke="#0D0D10" stroke-width="1.6"/>
+<text x="470" y="2418" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74">JobHandler&lt;T&gt;</text>
+<rect x="1258.0" y="298" width="24" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<rect x="3558.0" y="298" width="24" height="24" fill="#fff" stroke="#0D0D10" stroke-width="2.4"/>
+<text x="1294" y="340" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">REST /api/v1</text>
+<text x="1304" y="256" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">REST API</text>
+<rect x="1203" y="360" width="134" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="1270" y="388" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«delegate»</text>
+<text x="3594" y="340" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">webhook</text>
+<rect x="3397" y="217" width="347" height="66" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="3570" y="245" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«HTTPS»</text>
+<text x="3570" y="272" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">payment.succeeded / canceled</text>
+<rect x="3503" y="540" width="134" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="3570" y="568" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«delegate»</text>
+<rect x="2474" y="467" width="173" height="66" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2560" y="495" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«use»</text>
+<text x="2560" y="522" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">UserPrincipal</text>
+<text x="554" y="1062" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">SessionService</text>
+<text x="1304" y="1062" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">TrackerService</text>
+<text x="2054" y="1062" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">AnalyticsService</text>
+<text x="2736" y="1062" text-anchor="end" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">BillingService</text>
+<rect x="62" y="667" width="196" height="66" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="160" y="695" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«use»</text>
+<text x="160" y="722" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">validate(token)</text>
+<rect x="3101" y="970" width="78" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="3140" y="998" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«use»</text>
+<text x="1645" y="1266" text-anchor="middle" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">TrackerQuery</text>
+<text x="2395" y="1266" text-anchor="middle" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">EntitlementQuery</text>
+<rect x="1796" y="1077" width="208" height="66" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="1900" y="1105" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«use»</text>
+<text x="1900" y="1132" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">EntitlementQuery</text>
+<text x="434" y="1497" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">UserRepository</text>
+<text x="1184" y="1497" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">TrackerRepository</text>
+<text x="1934" y="1497" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">SummaryRepository</text>
+<text x="2684" y="1497" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">PaymentRepository</text>
+<text x="3212" y="1720" text-anchor="end" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">PaymentGateway</text>
+<rect x="3136" y="1476" width="78" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="3175" y="1504" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«use»</text>
+<text x="3596" y="1401" text-anchor="start" font-size="19" font-weight="400" fill="#0D0D10" font-family="JetBrains Mono, monospace">JobScheduler</text>
+<rect x="2192" y="1552" width="416" height="66" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2400" y="1580" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«use»</text>
+<text x="2400" y="1607" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">enqueue(job) в транзакции операции</text>
+<rect x="855" y="2160" width="89" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="900" y="2188" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«JDBC»</text>
+<rect x="1375" y="2090" width="89" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="1420" y="2118" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«JDBC»</text>
+<rect x="1975" y="1970" width="89" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2020" y="1998" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«JDBC»</text>
+<rect x="2575" y="2090" width="89" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2620" y="2118" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«JDBC»</text>
+<rect x="4067" y="2197" width="266" height="66" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="4200" y="2225" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«JDBC»</text>
+<text x="4200" y="2252" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">INSERT background_job</text>
+<rect x="4260" y="960" width="100" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="4310" y="988" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«HTTPS»</text>
+<rect x="765" y="2337" width="150" height="66" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="840" y="2365" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«JDBC»</text>
+<text x="840" y="2392" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">SKIP LOCKED</text>
+</svg>

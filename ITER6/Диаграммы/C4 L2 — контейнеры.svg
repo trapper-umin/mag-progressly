@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4400 2400" width="4400" height="2400" font-family="Manrope, Helvetica Neue, Arial, sans-serif">
+<text x="2000" y="80" text-anchor="start" font-size="30" font-weight="700" fill="#0D0D10">[Диаграмма контейнеров] Progressly</text>
+<text x="2000" y="114" text-anchor="start" font-size="20" font-weight="400" fill="#6E6E74">C4 · уровень 2: приложения и хранилища внутри системы</text>
+<rect x="110" y="440" width="3330" height="1390" rx="22" fill="none" stroke="#3452FF" stroke-width="2.6" stroke-dasharray="16 12"/>
+<text x="140" y="1778" text-anchor="start" font-size="26" font-weight="700" fill="#3452FF">Progressly</text>
+<text x="140" y="1808" text-anchor="start" font-size="19" font-weight="400" fill="#3452FF" font-family="JetBrains Mono, monospace">[Программная система]</text>
+<path d="M650 320 L650 596" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M650.0 596.0 L641.0 575.9 L659.0 575.9 Z" fill="#0D0D10"/>
+<path d="M1450 305 L1450 470 L850 470 L850 596" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M850.0 596.0 L841.0 575.9 L859.0 575.9 Z" fill="#0D0D10"/>
+<path d="M960 640 L1100 640 L1450 640" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M1450.0 640.0 L1429.9 649.0 L1429.9 631.0 Z" fill="#0D0D10"/>
+<path d="M1750 734 L1750 1016" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M1750.0 1016.0 L1741.0 995.9 L1759.0 995.9 Z" fill="#0D0D10"/>
+<path d="M3690 600 L2050 600" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M2050.0 600.0 L2070.1 591.0 L2070.1 609.0 Z" fill="#0D0D10"/>
+<path d="M2070 1030 L2400 1030 L2400 680 L3690 680" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3690.0 680.0 L3669.9 689.0 L3669.9 671.0 Z" fill="#0D0D10"/>
+<path d="M1750 1204 L1750 1445" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M1750.0 1445.0 L1741.0 1424.9 L1759.0 1424.9 Z" fill="#0D0D10"/>
+<path d="M2680 1170 L2480 1170 L2480 1560 L2130 1560" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M2130.0 1560.0 L2150.1 1551.0 L2150.1 1569.0 Z" fill="#0D0D10"/>
+<path d="M3200 1016 L3200 860 L3850 860 L3850 719" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3850.0 719.0 L3859.0 739.1 L3841.0 739.1 Z" fill="#0D0D10"/>
+<path d="M2800 1204 L2800 1960 L2400 1960 L2400 2106" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M2400.0 2106.0 L2391.0 2085.9 L2409.0 2085.9 Z" fill="#0D0D10"/>
+<path d="M3000 1204 L3000 2106" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3000.0 2106.0 L2991.0 2085.9 L3009.0 2085.9 Z" fill="#0D0D10"/>
+<path d="M3200 1204 L3200 1960 L3600 1960 L3600 2106" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M3600.0 2106.0 L3591.0 2085.9 L3609.0 2085.9 Z" fill="#0D0D10"/>
+<circle cx="650" cy="106.0" r="40" fill="#E6EAFF" stroke="#3452FF" stroke-width="2.8"/>
+<rect x="430" y="140" width="440" height="180" rx="46" fill="#E6EAFF" stroke="#3452FF" stroke-width="2.8"/>
+<text x="650" y="198" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">Пользователь</text>
+<text x="650" y="232" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Человек]</text>
+<text x="650" y="268" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">в т. ч. платящий</text>
+<circle cx="1450" cy="121.0" r="40" fill="#E6EAFF" stroke="#3452FF" stroke-width="2.8"/>
+<rect x="1230" y="155" width="440" height="150" rx="46" fill="#E6EAFF" stroke="#3452FF" stroke-width="2.8"/>
+<text x="1450" y="213" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">Администратор</text>
+<text x="1450" y="247" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Человек]</text>
+<rect x="340" y="596" width="620" height="188" rx="14" fill="#FFFFFF" stroke="#3452FF" stroke-width="2.8"/>
+<text x="650" y="642" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">Веб-клиент</text>
+<text x="650" y="676" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Контейнер: TypeScript, React]</text>
+<text x="650" y="716" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">Экраны трекера, аналитики и подписки; очередь</text>
+<text x="650" y="746" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">неотправленных записей в IndexedDB</text>
+<rect x="1450" y="546" width="600" height="188" rx="14" fill="#FFFFFF" stroke="#3452FF" stroke-width="2.8"/>
+<text x="1750" y="592" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">Обратный прокси</text>
+<text x="1750" y="626" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Контейнер: Nginx]</text>
+<text x="1750" y="666" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">TLS, раздача статики SPA, лимит запросов, IP-</text>
+<text x="1750" y="696" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">фильтр webhook</text>
+<rect x="1430" y="1016" width="640" height="188" rx="14" fill="#3452FF" stroke="#3452FF" stroke-width="2.8"/>
+<text x="1750" y="1062" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">API-приложение</text>
+<text x="1750" y="1096" text-anchor="middle" font-size="19" font-weight="400" fill="#DDE3FF" font-family="JetBrains Mono, monospace">[Контейнер: Java 21, Spring Boot 3]</text>
+<text x="1750" y="1136" text-anchor="middle" font-size="20" font-weight="400" fill="#DDE3FF">Модульный монолит: REST /api/v1, бизнес-логика</text>
+<text x="1750" y="1166" text-anchor="middle" font-size="20" font-weight="400" fill="#DDE3FF">шести модулей, проверка сессии и прав</text>
+<rect x="2680" y="1016" width="640" height="188" rx="14" fill="#FFFFFF" stroke="#3452FF" stroke-width="2.8"/>
+<text x="3000" y="1062" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">Фоновый обработчик</text>
+<text x="3000" y="1096" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Контейнер: тот же артефакт, профиль worker]</text>
+<text x="3000" y="1136" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">Очередь задач: AI-сводки, уведомления,</text>
+<text x="3000" y="1166" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">автопродление, сверка платежей</text>
+<path d="M1370.0 1471.0 A380.0 26 0 0 1 2130.0 1471.0 V1649.0 A380.0 26 0 0 1 1370.0 1649.0 Z" fill="#FFFFFF" stroke="#3452FF" stroke-width="2.8"/>
+<path d="M1370.0 1471.0 A380.0 26 0 0 0 2130.0 1471.0" fill="none" stroke="#3452FF" stroke-width="2.8"/>
+<text x="1750" y="1533" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">База данных</text>
+<text x="1750" y="1567" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Контейнер: PostgreSQL 17]</text>
+<text x="1750" y="1605" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">Схема progressly: 12 таблиц итерации 5 + login_token,</text>
+<text x="1750" y="1635" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">background_job</text>
+<rect x="3690" y="561" width="520" height="158" rx="14" fill="#F1F1EC" stroke="#8E8E94" stroke-width="2.8"/>
+<text x="3950" y="607" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">YooKassa</text>
+<text x="3950" y="641" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Внешняя система]</text>
+<text x="3950" y="681" text-anchor="middle" font-size="20" font-weight="400" fill="#6E6E74">Платежи</text>
+<rect x="2140" y="2106" width="520" height="128" rx="14" fill="#F1F1EC" stroke="#8E8E94" stroke-width="2.8"/>
+<text x="2400" y="2152" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">Telegram Bot API</text>
+<text x="2400" y="2186" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Внешняя система]</text>
+<rect x="2740" y="2106" width="520" height="128" rx="14" fill="#F1F1EC" stroke="#8E8E94" stroke-width="2.8"/>
+<text x="3000" y="2152" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">SMTP-сервер</text>
+<text x="3000" y="2186" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Внешняя система]</text>
+<rect x="3330" y="2106" width="540" height="128" rx="14" fill="#F1F1EC" stroke="#8E8E94" stroke-width="2.8"/>
+<text x="3600" y="2152" text-anchor="middle" font-size="28" font-weight="700" fill="#0D0D10">LLM-сервер qwen2.5</text>
+<text x="3600" y="2186" text-anchor="middle" font-size="19" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[Внешняя система, Ollama]</text>
+<rect x="150" y="1920" width="44" height="30" rx="14" fill="#E6EAFF" stroke="#3452FF" stroke-width="2.4"/>
+<text x="210" y="1943" text-anchor="start" font-size="20" font-weight="400" fill="#6E6E74">Человек</text>
+<rect x="150" y="1966" width="44" height="30" rx="6" fill="#fff" stroke="#3452FF" stroke-width="2.4"/>
+<text x="210" y="1989" text-anchor="start" font-size="20" font-weight="400" fill="#6E6E74">Контейнер</text>
+<rect x="150" y="2012" width="44" height="30" rx="6" fill="#3452FF" stroke="#3452FF" stroke-width="2.4"/>
+<text x="210" y="2035" text-anchor="start" font-size="20" font-weight="400" fill="#6E6E74">Контейнер, раскрытый на L3</text>
+<rect x="150" y="2058" width="44" height="30" rx="6" fill="#F1F1EC" stroke="#8E8E94" stroke-width="2.4"/>
+<text x="210" y="2081" text-anchor="start" font-size="20" font-weight="400" fill="#6E6E74">Внешняя система</text>
+<rect x="527" y="445" width="246" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="650" y="475" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Работает в браузере</text>
+<text x="650" y="503" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[HTTPS]</text>
+<rect x="1362" y="365" width="177" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="1450" y="395" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Раздел /admin</text>
+<text x="1450" y="423" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[HTTPS]</text>
+<rect x="1106" y="605" width="328" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="1270" y="635" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Вызовы API</text>
+<text x="1270" y="663" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[JSON/HTTPS, cookie-сессия]</text>
+<rect x="1608" y="825" width="284" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="1750" y="855" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Проксирует /api/v1</text>
+<text x="1750" y="883" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[HTTP, внутренняя сеть]</text>
+<rect x="2385" y="565" width="270" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="2520" y="595" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Уведомление о платеже</text>
+<text x="2520" y="623" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[HTTPS webhook]</text>
+<rect x="2225" y="811" width="351" height="98" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="2400" y="841" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Создать платёж,</text>
+<text x="2400" y="869" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">запросить статус</text>
+<text x="2400" y="897" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[HTTPS/JSON, Idempotence-Key]</text>
+<rect x="1656" y="1315" width="188" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="1750" y="1345" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Читает и пишет</text>
+<text x="1750" y="1373" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[JDBC, SQL]</text>
+<rect x="2361" y="1371" width="239" height="98" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="2480" y="1401" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Берёт задачи,</text>
+<text x="2480" y="1429" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">пишет результат</text>
+<text x="2480" y="1457" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[JDBC, SKIP LOCKED]</text>
+<rect x="3368" y="825" width="304" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="3520" y="855" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Сверка зависших платежей</text>
+<text x="3520" y="883" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[HTTPS/JSON]</text>
+<rect x="2520" y="1925" width="160" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="2600" y="1955" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Уведомления</text>
+<text x="2600" y="1983" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[HTTPS/JSON]</text>
+<rect x="2952" y="1665" width="96" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="3000" y="1695" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Письма</text>
+<text x="3000" y="1723" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[SMTP]</text>
+<rect x="3241" y="1925" width="317" height="70" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DEDED8" stroke-width="1.4"/>
+<text x="3400" y="1955" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">Генерация сводки</text>
+<text x="3400" y="1983" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">[HTTP/JSON, тайм-аут 60 с]</text>
+</svg>
