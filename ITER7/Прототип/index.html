@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progressly — кликабельный прототип (итерация 7)</title>
+<style>
+  :root { --ink:#17171C; --mut:#6E6E74; --g1:#F2F2F4; --g2:#DEDEE2; --g3:#B9B9C0; --dark:#5E5E66; }
+  * { box-sizing:border-box; margin:0; padding:0 }
+  body { font:15px/1.4 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:#ECECEF;
+         display:flex; gap:32px; justify-content:center; align-items:flex-start; padding:28px }
+  .side { width:300px; font-size:13.5px; color:var(--mut) }
+  .side h1 { font-size:18px; color:var(--ink); margin-bottom:6px }
+  .side h2 { font-size:13px; text-transform:uppercase; letter-spacing:.08em; margin:18px 0 8px; color:var(--ink) }
+  .side input { width:auto }
+  .side label { display:flex; gap:8px; align-items:center; margin:6px 0; cursor:pointer }
+  .side .log { font:12px/1.5 Menlo, monospace; background:#fff; border:1px solid var(--g2); border-radius:10px; padding:10px; min-height:120px; white-space:pre-wrap }
+  .phone { width:360px; height:740px; background:#fff; border:2px solid var(--ink); border-radius:40px; overflow:hidden; position:relative; display:flex; flex-direction:column }
+  header { height:60px; display:flex; align-items:center; gap:10px; padding:0 18px; border-bottom:1px solid var(--g2); flex:none }
+  header .logo { width:28px; height:28px; border-radius:8px; background:var(--g2) }
+  header b { flex:1 } header .av { width:28px; height:28px; border-radius:50%; background:var(--g2) }
+  main { flex:1; overflow:auto; padding:18px }
+  nav { height:64px; display:flex; border-top:1px solid var(--g2); flex:none }
+  nav button { flex:1; border:0; background:none; font-size:11px; color:var(--mut); cursor:pointer }
+  nav button.on { color:var(--ink); font-weight:800 }
+  h2.t { font-size:26px; margin:4px 0 12px } .k { font-size:11px; letter-spacing:.12em; color:var(--mut); font-weight:700 }
+  button.btn { width:100%; padding:13px; border-radius:12px; border:1.5px solid var(--g3); background:#fff; font:inherit; font-weight:700; cursor:pointer; margin-top:10px }
+  button.btn.main { background:var(--dark); color:#fff; border-color:var(--dark) }
+  button.btn:disabled { opacity:.5; cursor:default }
+  button.link { border:0; background:none; color:var(--mut); font:inherit; font-weight:600; cursor:pointer; padding:4px 0 }
+  input { width:100%; padding:13px; border-radius:12px; border:1.5px solid var(--ink); font:inherit; font-size:18px }
+  input.err { border-width:3px }
+  .row { display:flex; align-items:center; gap:12px; border:1px solid var(--g3); border-radius:12px; padding:12px; margin-top:8px; cursor:pointer; background:#fff; width:100%; font:inherit; text-align:left }
+  .row .box { width:24px; height:24px; border-radius:6px; border:1.5px solid var(--g3); display:grid; place-items:center; color:#fff; font-size:13px }
+  .row.done .box { background:var(--dark); border-color:var(--dark) }
+  .row .v { margin-left:auto; font-size:13px; color:var(--mut); text-align:right } .row.done .v { color:var(--ink); font-weight:600 }
+  .row.pend { border:1.5px dashed var(--ink) }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:12px 0 }
+  .stats div { background:var(--g1); border-radius:12px; padding:10px 4px; text-align:center; font-weight:800; font-size:19px }
+  .stats small { display:block; font-size:9.5px; letter-spacing:.1em; color:var(--mut); font-weight:700 }
+  .days { display:flex; justify-content:space-between; margin:10px 0 4px }
+  .days button { width:38px; height:38px; border-radius:50%; border:1.2px solid var(--g3); background:var(--g2); font:inherit; font-size:12px; font-weight:700; cursor:pointer }
+  .days button.today { background:var(--dark); color:#fff } .days button.fut { background:#fff; border-style:dashed; color:var(--g3) }
+  .card { border:1px solid var(--g3); border-radius:12px; padding:12px 14px; margin-top:10px; font-size:13.5px; background:#fff; cursor:pointer }
+  .note { background:var(--g1); border-radius:12px; padding:10px 12px; font-size:13px; margin-top:10px }
+  .hint { font-size:12.5px; color:var(--mut); margin-top:6px } .errt { font-size:13px; font-weight:700; margin-top:8px }
+  .bar { height:10px; background:var(--g2); border-radius:5px; overflow:hidden; margin-top:12px } .bar i { display:block; height:100%; background:var(--dark); width:0; transition:width 2.6s linear }
+  .ph { height:10px; background:var(--g2); border-radius:5px; margin:8px 0 }
+  .dim { position:absolute; inset:60px 0 64px 0; background:rgba(0,0,0,.2); display:flex; align-items:center; padding:14px }
+  .sheet { background:#fff; border:1.5px solid var(--ink); border-radius:18px; padding:18px; width:100% }
+  .toast { position:absolute; left:16px; right:16px; bottom:80px; background:var(--dark); color:#fff; border-radius:12px; padding:12px 14px; font-weight:700; font-size:13.5px }
+  [role=status]:empty { display:none }
+</style>
+</head>
+<body>
+<div class="phone" id="phone"></div>
+<aside class="side">
+  <h1>Кликабельный прототип</h1>
+  <p>Тип: низкодетализированный, интерактивный, вертикальный (UC-01 и UC-02 насквозь), одноразовый, не бумажный. Экраны Э1–Э7 по карте навигации итерации 7. Письмо со ссылкой для входа имитируется кнопками на Э2.</p>
+  <h2>Условия сценария</h2>
+  <label><input type="checkbox" id="pro"> Тариф PRO (иначе FREE → Э6)</label>
+  <label><input type="checkbox" id="off"> Нет сети (UC-01 E1)</label>
+  <label><input type="checkbox" id="fail"> Модель не отвечает (UC-02 A5)</label>
+  <label><input type="checkbox" id="few"> Меньше 5 дней данных (UC-02 A4)</label>
+  <h2>Что проверить</h2>
+  <p>T1: войти и отметить 6 стаканов воды и 30 мин учёбы. Альтернативы: ввести 25 (A3), нажать будущий день (A1), включить «Нет сети» (E1).<br>
+  T3: открыть AI-отчёт за неделю — как FREE и как PRO.</p>
+  <h2>Переходы (журнал)</h2>
+  <div class="log" id="log"></div>
+</aside>
+<script>
+const $ = s => document.querySelector(s);
+const st = { screen:'login', email:'', fields:[
+  { id:'workout', name:'Тренировка', unit:'мин', max:300, v:'30', q:'Сколько минут тренировки?' },
+  { id:'water', name:'Вода', unit:'стаканов', max:20, v:'', prev:7, q:'Сколько стаканов воды?' },
+  { id:'study', name:'Учёба', unit:'мин', max:600, v:'', q:'Сколько минут учёбы?' } ],
+  dialog:null, err:'', pending:[], toast:'', streak:5, report:'search', returnTo:null };
+const log = m => { const l = $('#log'); l.textContent = m + '\n' + l.textContent; };
+const go = (s, why) => { log(`${st.screen} → ${s}${why ? '  [' + why + ']' : ''}`); st.screen = s; st.err = ''; render(); };
+const done = () => st.fields.filter(f => f.v !== '').length;
+function toast(t) { st.toast = t; render(); setTimeout(() => { st.toast = ''; render(); }, 3500); }
+
+const shell = (body, tab, overlay = '') => `
+  <header><div class="logo"></div><b>Progressly</b><div class="av"></div></header>
+  <main>${body}</main>
+  <nav>${['Календарь','Цели','Аналитика','Профиль'].map(n =>
+    `<button class="${n===tab?'on':''}" onclick="tab('${n}')">${n}</button>`).join('')}</nav>
+  ${overlay}${st.toast ? `<div class="toast" role="status">${st.toast}</div>` : ''}`;
+
+function tab(n) {
+  if (n === 'Календарь') go('calendar', 'таб');
+  else if (n === 'Аналитика') openReport();
+  else toast(`«${n}» — вне охвата итерации`);
+}
+
+const S = {
+  login: () => `<main style="padding:40px 22px">
+      <div class="logo" style="width:52px;height:52px;border-radius:14px;background:var(--g2);margin:0 auto"></div>
+      <h2 class="t" style="text-align:center;margin-top:18px">Добро пожаловать</h2>
+      <p class="hint" style="text-align:center">Войдите или создайте аккаунт</p>
+      <label class="k" for="em" style="display:block;margin-top:24px">EMAIL</label>
+      <input id="em" type="email" autocomplete="email" placeholder="name@mail.ru" value="${st.email}">
+      ${st.err ? `<p class="errt">${st.err}</p>` : ''}
+      <button class="btn main" onclick="sendLink()">Получить ссылку для входа</button>
+      <p class="hint" style="text-align:center;margin-top:18px">— или —</p>
+      <button class="btn" aria-label="Войти через Telegram" onclick="login('Telegram: подпись верна (UC-03)')">Войти через Telegram</button>
+      </main>`,
+  mail: () => `<main style="padding:24px 22px">
+      <button class="link" onclick="go('login','изменить email')">‹ Изменить email</button>
+      ${st.expired ? `<div class="card" role="alert" style="border:2px solid var(--ink);cursor:default;margin-top:22px"><b>⚠ Ссылка устарела или уже использована.</b><p class="hint">Запросите новую — это быстро.</p></div>
+      <button class="btn main" onclick="sendLink(true)">Отправить новую ссылку</button>
+      <p class="hint" style="text-align:center;margin-top:14px">— или —</p>
+      <button class="btn" onclick="login('Telegram: подпись верна (UC-03)')">Войти через Telegram</button>`
+      : `<h2 class="t" style="text-align:center;margin-top:26px">Проверьте почту</h2>
+      <p class="hint" style="text-align:center">Ссылка для входа отправлена на ${st.email.replace(/^(.).*@/, '$1***@')}</p>
+      <div class="note" style="text-align:center">Ссылка действует 15 минут. Откройте её на этом устройстве.</div>
+      <p class="hint" style="text-align:center;margin-top:14px">Отправить снова через 0:42</p>
+      <p class="k" style="margin-top:26px">ИМИТАЦИЯ ПИСЬМА (ПРОТОТИП)</p>
+      <button class="btn main" onclick="login('ссылка из письма [действует]')">Открыть письмо и перейти по ссылке</button>
+      <button class="btn" onclick="expire()">Перейти по ссылке через 16 минут (A3)</button>`}</main>`,
+  calendar: () => shell(`<p class="k">СЕГОДНЯ</p>
+      <div style="display:flex;justify-content:space-between;align-items:center"><h2 class="t">Календарь</h2>
+        <button class="link" onclick="limit()" style="border:1px solid var(--g3);border-radius:10px;padding:4px 10px;font-size:12px">трекеров 1 / 1 · + трекер</button></div>
+      <div class="stats"><div>${Math.round(done()/3*100)} %<small>ПРОГРЕСС</small></div><div>${done()} / 3<small>ВЫПОЛНЕНО</small></div><div>${st.streak} дн.<small>СТРИК</small></div></div>
+      <div class="card" onclick="openReport()"><b>AI-отчёт за неделю${$('#pro').checked ? '' : ' · PRO'}</b><br><span class="hint">сводка, инсайты, советы</span></div>
+      <p style="margin-top:14px;font-weight:700;font-size:13px">‹ 7 – 13 декабря ›</p>
+      <div class="days">${[7,8,9,10,11,12,13].map(d => `<button class="${d===8?'today':d>8?'fut':''}" onclick="${d>8?'future()':'0'}" aria-label="${d} декабря${d>8?', нельзя вносить данные в будущее':''}">${d}</button>`).join('')}</div>
+      <div role="status" class="hint">${st.err}</div>
+      ${st.fields.map((f,i) => `<button class="row ${f.v!==''?'done':''} ${st.pending.includes(f.id)?'pend':''}" onclick="openField(${i})">
+        <span class="box">${f.v!==''?'✓':''}</span><b>${f.name}</b>
+        <span class="v">${f.v!=='' ? `${f.v} ${f.unit}` : 'отметить'}${st.pending.includes(f.id)?'<br><small>↻ не сохранено</small>':''}</span></button>`).join('')}
+      ${st.pending.length ? `<div class="note" role="status">Нет связи. Запись сохранена на устройстве — отправим сами, когда появится сеть.</div>` : ''}`,
+    'Календарь', st.dialog !== null ? dialog() : ''),
+  paywall: () => shell(`<button class="link" onclick="go('calendar','«Назад»')">‹ Назад</button>
+      <div class="card" style="text-align:center;border-style:dashed;cursor:default;margin-top:14px">
+        <div style="width:48px;height:48px;border-radius:12px;background:var(--g1);margin:6px auto;display:grid;place-items:center;font-weight:800">PRO</div>
+        <h3 style="margin-top:8px">${st.paywallWhat}</h3><p class="hint">доступно в PRO</p>
+        <div style="background:var(--g1);border-radius:10px;padding:12px;margin-top:12px"><div class="ph"></div><div class="ph" style="width:80%"></div><div class="ph" style="width:60%"></div></div>
+        <p style="margin-top:10px;font-size:13px">${st.paywallWhat.startsWith('AI') ? 'Что внутри: итог недели, 3 инсайта и советы' : 'В PRO — трекеры и история без ограничений'}</p>
+        <button class="btn main" onclick="go('pricing','«Попробовать PRO»')">Попробовать PRO 7 дней</button>
+        <p class="hint">затем 299 ₽/мес · цена из /tariffs</p></div>`, 'Аналитика'),
+  pricing: () => shell(`<h2 class="t" style="text-align:center">PRO</h2>
+      <div class="card" style="cursor:default">PRO на 1 месяц — 299 ₽<br><span class="hint">первые 7 дней бесплатно (FREE_PRO)</span></div>
+      <p class="hint">Цена и период — из GET /tariffs. Автопродление, отмена в профиле. Оплата через ЮKassa.</p>
+      <button class="btn main" onclick="pay()">Подключить PRO за 299 ₽ в месяц</button>`, 'Аналитика'),
+  report: () => shell(`<button class="link" onclick="go('calendar','«Назад»')">‹ Календарь</button>
+      <h2 class="t">AI-отчёт</h2><div class="note" style="text-align:center;font-weight:700">‹ 1 – 7 декабря ›</div>${R[st.report]()}`, 'Аналитика'),
+};
+const R = {
+  search: () => `<p class="hint" role="status">Ищем готовый отчёт…</p>`,
+  gen: () => `<div class="card" style="cursor:default" role="status"><b>Готовим отчёт…</b>
+      <p class="hint">Собрали 6 дней записей. Обычно это занимает до 1 минуты.</p><div class="bar"><i id="bar"></i></div></div>
+      <div class="ph"></div><div class="ph" style="width:70%"></div>
+      <div class="note">Можно закрыть экран — пришлём уведомление, когда будет готово</div>`,
+  ready: () => `<p class="hint" style="margin-top:10px">сформирован 8 дек. в 10:42 · qwen2.5</p>
+      <h3 style="margin-top:10px">Итог недели</h3><div class="ph"></div><div class="ph" style="width:85%"></div>
+      <h3 style="margin-top:12px">Инсайты</h3>${'<div class="ph" style="width:90%"></div>'.repeat(3)}
+      <h3 style="margin-top:12px">Советы</h3>${'<div class="ph" style="width:75%"></div>'.repeat(2)}
+      <button class="btn" onclick="this.textContent='✓ Прочитано';log('PATCH /summaries/{id} readAt')">Отметить прочитанным</button>`,
+  failed: () => `<div class="card" style="border:2px solid var(--ink);cursor:default" role="alert"><b>⚠ Отчёт не получился</b>
+      <p class="hint">Модель не ответила за 3 попытки. Записи целы. Попробуйте через пару минут.</p>
+      <button class="btn main" onclick="startGen('«Повторить» / POST')">Повторить</button></div>`,
+  few: () => `<div class="card" style="border-style:dashed;cursor:default"><b>Мало данных за неделю</b>
+      <p class="hint">Заполнено 3 дня из 5 нужных. Отчёт появится, когда записей станет достаточно.</p>
+      <button class="btn" onclick="go('calendar','«Заполнить сегодня»')">Заполнить сегодня</button></div>`,
+};
+function dialog() {
+  const f = st.fields[st.dialog];
+  return `<div class="dim" onclick="if(event.target===this)closeD()"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="dt">
+    <div style="display:flex;justify-content:space-between"><b id="dt" style="font-size:18px">${f.name}</b><button class="link" aria-label="Закрыть" onclick="closeD()">✕</button></div>
+    <p class="hint" style="margin-top:0">вторник, 8 декабря</p>
+    <label for="val" style="display:block;font-weight:700;font-size:13.5px;margin-top:14px">${f.q}</label>
+    <div style="position:relative;margin-top:6px"><input id="val" inputmode="numeric" class="${st.err?'err':''}" value="${f.v}" aria-describedby="vh">
+      <span style="position:absolute;right:14px;top:16px;color:var(--mut);font-size:13px">${f.unit}</span></div>
+    ${st.err ? `<p class="errt" id="vh" role="alert">⚠ ${st.err}</p>` : `<p class="hint" id="vh">от 0 до ${f.max}${f.prev ? ' · вчера: ' + f.prev : ''}</p>`}
+    <div style="display:flex;gap:10px"><button class="btn" onclick="st.fields[st.dialog].v='';closeD('«Очистить»')">Очистить</button>
+    <button class="btn main" onclick="save()">Сохранить</button></div></div></div>`;
+}
+function sendLink(again) {
+  const e = $('#em') ? $('#em').value.trim() : st.email; st.email = e;
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)) { st.err = 'Проверьте адрес: например, name@mail.ru'; log('Э1: формат email неверен (подсказка клиента)'); return render(); }
+  log('POST /auth/magic-links → 202'); st.expired = false; go('mail', again ? '«Отправить новую ссылку»' : 'email верен / отправить ссылку');
+}
+function expire() { log('POST /sessions (magic_link) → 401 LINK_EXPIRED'); st.expired = true; render(); }
+function login(why) { log('POST /sessions → 201, cookie'); const to = st.returnTo || 'calendar'; st.returnTo = null; go(to, why); }
+function openField(i) { st.dialog = i; st.err = ''; log(`GET /trackers/{id}/entries/2026-12-08 → 200 (Э4: ${st.fields[i].name})`); render(); setTimeout(() => $('#val') && $('#val').focus(), 0); }
+function closeD(why) { log(`Э4 → Э3 [${why || '✕ / Esc'}]`); const i = st.dialog; st.dialog = null; st.err = ''; render(); }
+function save() {
+  const f = st.fields[st.dialog], v = $('#val').value.trim();
+  if (v !== '' && (isNaN(+v) || +v < 0 || +v > f.max)) {
+    f.v = v; st.err = `Не больше ${f.max} ${f.unit} в день. Исправьте значение и сохраните.`;
+    log('PUT entry → 422 VALIDATION_FAILED (A3)'); render(); return $('#val').focus();
+  }
+  f.v = v; st.dialog = null; st.err = '';
+  if ($('#off').checked) { st.pending.push(f.id); log('PUT entry → нет сети: в OfflineQueue (E1)'); render(); return; }
+  log('PUT entry → 200/201 SaveResult');
+  if (done() === 3) st.streak = 6;
+  toast(done() === 3 ? '✓ Сохранено · серия 6 дней — так держать' : '✓ Сохранено');
+}
+function future() { st.err = 'Нельзя вносить данные в будущее — можно сегодня или прошлые дни (A1)'; log('Э3: будущий день — подсказка (A1)'); render(); }
+function limit() { if ($('#pro').checked) return toast('PRO: трекеры без ограничений'); log('/me.limits.maxTrackers = 1 → Э6 до запроса (A6)'); st.paywallWhat = 'Больше одного трекера'; go('paywall', 'лимит FREE (A6)'); }
+function openReport() {
+  if (!$('#pro').checked) { st.paywallWhat = 'AI-отчёт за неделю'; log('GET /summaries → 403 PRO_REQUIRED'); return go('paywall', 'UC-02 A2'); }
+  st.report = 'search'; go('report', '«AI-отчёт» [PRO]');
+  setTimeout(() => { log('GET /summaries → 200 []'); if ($('#few').checked) { log('POST /summaries → 422 NOT_ENOUGH_DATA'); st.report = 'few'; return render(); } startGen('[нет] / POST'); }, 700);
+}
+function startGen(why) {
+  log(`POST /summaries → 202 [${why}]`); st.report = 'gen'; render();
+  requestAnimationFrame(() => { const b = $('#bar'); if (b) b.style.width = '100%'; });
+  setTimeout(() => { if (st.screen !== 'report') return;
+    if ($('#fail').checked) { log('GET /summary-jobs/{id} → FAILED AI_UNAVAILABLE'); st.report = 'failed'; }
+    else { log('GET /summary-jobs/{id} → DONE'); st.report = 'ready'; } render(); }, 2800);
+}
+function pay() { log('POST /payments → 201 → ЮKassa (UC-04, вне охвата) → оплачено'); $('#pro').checked = true; toast('PRO активен'); openReport(); }
+function render() { $('#phone').innerHTML = S[st.screen](); }
+$('#off').addEventListener('change', e => { if (!e.target.checked && st.pending.length) { log('online → повтор PUT из OfflineQueue → 200'); st.pending = []; toast('✓ Записи отправлены'); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && st.dialog !== null) closeD('Esc'); });
+render(); log('начало → Э1 Вход');
+</script>
+</body>
+</html>

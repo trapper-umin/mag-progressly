@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" width="1800" height="1000"><defs><marker id="ah_6E6E74" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E6E74"/></marker><marker id="ah_C2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker><marker id="ah_3452FF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3452FF"/></marker><marker id="ah_A7A7AE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A7A7AE"/></marker><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17171C"/></marker><marker id="ah_1E9E55" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E9E55"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<circle cx="230" cy="70" r="9" fill="#17171C"/>
+<path d="M230,79 L230,120" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="120" y="120" width="220" height="90" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="230.0" y="146" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#3452FF" text-anchor="middle"><tspan x="230.0" dy="0">Э1 /login</tspan></text>
+<text x="230.0" y="168" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="230.0" dy="0">Вход</tspan></text>
+<text x="230.0" y="189" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="230.0" dy="0">email или Telegram</tspan></text>
+<rect x="120" y="380" width="220" height="90" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="230.0" y="406" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#3452FF" text-anchor="middle"><tspan x="230.0" dy="0">Э2 /login</tspan></text>
+<text x="230.0" y="428" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="230.0" dy="0">Письмо отправлено</tspan></text>
+<text x="230.0" y="449" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="230.0" dy="0">ссылка на 15 мин</tspan></text>
+<path d="M190,210 L190,380" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="196" y="273" width="124" height="38" fill="#fff" opacity="0.92"/>
+<text x="200" y="286" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="200" dy="0">[email верен] /</tspan><tspan x="200" dy="17">отправить ссылку</tspan></text>
+<path d="M310,380 L310,210" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="316" y="317" width="74" height="38" fill="#fff" opacity="0.92"/>
+<text x="320" y="330" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="320" dy="0">«Изменить</tspan><tspan x="320" dy="17">email»</tspan></text>
+<path d="M170,470 C170,530 290,530 290,470" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="95" y="539" width="270" height="38" fill="#fff" opacity="0.92"/>
+<text x="230" y="552" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="230" dy="0">ссылка истекла (A3) /</tspan><tspan x="230" dy="17">«Ссылка устарела», «Отправить снова»</tspan></text>
+<rect x="480" y="24" width="1300" height="952" rx="26" fill="#FAFAFB" stroke="#17171C" stroke-width="1.8" />
+<text x="504" y="54" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#17171C" text-anchor="start"><tspan x="504" dy="0">Сессия активна</tspan></text>
+<path d="M340,160 L900,160" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="430" y="137" width="379" height="21" fill="#fff" opacity="0.92"/>
+<text x="620" y="150" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="620" dy="0">Telegram [подпись верна] / сессия → returnTo или Э3</tspan></text>
+<path d="M340,420 L900,200" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="496" y="382" width="234" height="38" fill="#fff" opacity="0.92"/>
+<text x="500" y="395" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="500" dy="0">переход по ссылке [действует] /</tspan><tspan x="500" dy="17">сессия → returnTo или Э3</tspan></text>
+<path d="M480,690 L40,690 L40,180 L120,180" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="56" y="643" width="234" height="38" fill="#fff" opacity="0.92"/>
+<text x="60" y="656" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="60" dy="0">401 SESSION_EXPIRED / запомнить</tspan><tspan x="60" dy="17">returnTo, «Сессия истекла» (E2)</tspan></text>
+<rect x="900" y="125" width="260" height="110" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1030.0" y="151" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#3452FF" text-anchor="middle"><tspan x="1030.0" dy="0">Э3 /calendar</tspan></text>
+<text x="1030.0" y="173" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1030.0" dy="0">Календарь</tspan></text>
+<text x="1030.0" y="194" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1030.0" dy="0">День · Неделя</tspan><tspan x="1030.0" dy="17">прогресс, стрик, поля</tspan></text>
+<rect x="900" y="440" width="260" height="90" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1030.0" y="466" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#3452FF" text-anchor="middle"><tspan x="1030.0" dy="0">Э4</tspan></text>
+<text x="1030.0" y="488" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1030.0" dy="0">Ввод значения</tspan></text>
+<text x="1030.0" y="509" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1030.0" dy="0">диалог поля</tspan></text>
+<rect x="560" y="720" width="240" height="90" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="680.0" y="746" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#3452FF" text-anchor="middle"><tspan x="680.0" dy="0">Э6</tspan></text>
+<text x="680.0" y="768" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="680.0" dy="0">Заглушка PRO</tspan></text>
+<text x="680.0" y="789" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="680.0" dy="0">что даёт PRO</tspan></text>
+<rect x="1290" y="720" width="220" height="90" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1400.0" y="746" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#3452FF" text-anchor="middle"><tspan x="1400.0" dy="0">Э7 /pricing</tspan></text>
+<text x="1400.0" y="768" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1400.0" dy="0">Тарифы</tspan></text>
+<text x="1400.0" y="789" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1400.0" dy="0">GET /tariffs</tspan></text>
+<rect x="1590" y="720" width="180" height="90" rx="16" fill="#F4F4F6" stroke="#6E6E74" stroke-width="1.8" stroke-dasharray="7 5" />
+<text x="1680.0" y="746" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1680.0" dy="0">ЮKassa</tspan></text>
+<text x="1680.0" y="767" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1680.0" dy="0">UC-04, вне охвата</tspan></text>
+<path d="M1000,125 C1000,80 1080,80 1080,125" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="898" y="37" width="285" height="38" fill="#fff" opacity="0.92"/>
+<text x="1040" y="50" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1040" dy="0">[день &gt; сегодня] / подсказка</tspan><tspan x="1040" dy="17">«Нельзя вносить данные в будущее» (A1)</tspan></text>
+<path d="M960,235 L960,440" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="966" y="287" width="146" height="55" fill="#fff" opacity="0.92"/>
+<text x="970" y="300" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="970" dy="0">нажать поле</tspan><tspan x="970" dy="17">[день ≤ сегодня] /</tspan><tspan x="970" dy="17">GET запись (ш. 1–3)</tspan></text>
+<path d="M1130,440 L1130,235" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1136" y="278" width="169" height="100" fill="#fff" opacity="0.92"/>
+<text x="1140" y="290" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1140" dy="0">«Сохранить» [верно] /</tspan><tspan x="1140" dy="16">PUT запись; стрик,</tspan><tspan x="1140" dy="16">прогресс (ш. 4–9)</tspan><tspan x="1140" dy="16">[нет сети] / в очередь,</tspan><tspan x="1140" dy="16">«не сохранено» (E1);</tspan><tspan x="1140" dy="16">✕ · Esc / без изменений</tspan></text>
+<path d="M970,530 C970,585 1100,585 1100,530" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="947" y="593" width="175" height="38" fill="#fff" opacity="0.92"/>
+<text x="1035" y="606" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1035" dy="0">«Сохранить» [неверно] /</tspan><tspan x="1035" dy="17">ошибка у поля (A3)</tspan></text>
+<path d="M935,235 L790,720" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="816" y="637" width="299" height="55" fill="#fff" opacity="0.92"/>
+<text x="820" y="650" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="820" dy="0">[тариф FREE]: «AI-отчёт», «+ трекер» /</tspan><tspan x="820" dy="17">403 PRO_REQUIRED · TARIFF_LIMIT_EXCEEDED</tspan><tspan x="820" dy="17">(UC-02 A2, UC-01 A6)</tspan></text>
+<path d="M600,720 L912,235" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="680" y="457" width="59" height="21" fill="#fff" opacity="0.92"/>
+<text x="735" y="470" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="end"><tspan x="735" dy="0">«Назад»</tspan></text>
+<path d="M800,765 L1290,765" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="979" y="777" width="132" height="21" fill="#fff" opacity="0.92"/>
+<text x="1045" y="790" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1045" dy="0">«Попробовать PRO»</tspan></text>
+<path d="M1510,765 L1590,765" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1483" y="688" width="134" height="36" fill="#fff" opacity="0.92"/>
+<text x="1550" y="700" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1550" dy="0">«Подключить PRO» /</tspan><tspan x="1550" dy="16">POST /payments</tspan></text>
+<path d="M1680,720 L1680,580" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1686" y="638" width="85" height="36" fill="#fff" opacity="0.92"/>
+<text x="1690" y="650" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1690" dy="0">оплачено /</tspan><tspan x="1690" dy="16">PRO активен</tspan></text>
+<rect x="1290" y="100" width="470" height="480" rx="22" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1310" y="128" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#17171C" text-anchor="start"><tspan x="1310" dy="0">Э5  AI-отчёт за неделю</tspan></text>
+<path d="M1160,205 L1290,205" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1168" y="220" width="113" height="52" fill="#fff" opacity="0.92"/>
+<text x="1225" y="232" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1225" dy="0">«AI-отчёт» или</tspan><tspan x="1225" dy="16">таб «Аналитика»</tspan><tspan x="1225" dy="16">[PRO]</tspan></text>
+<path d="M1290,160 L1160,160" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1196" y="137" width="59" height="21" fill="#fff" opacity="0.92"/>
+<text x="1225" y="150" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1225" dy="0">«Назад»</tspan></text>
+<circle cx="1425" cy="160" r="8" fill="#17171C"/>
+<path d="M1425,168 L1425,185" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1345" y="185" width="160" height="56" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1425.0" y="211" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1425.0" dy="0">Поиск готового</tspan></text>
+<rect x="1590" y="185" width="160" height="56" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1670.0" y="211" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1670.0" dy="0">Готов</tspan></text>
+<rect x="1345" y="320" width="160" height="70" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1425.0" y="346" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1425.0" dy="0">Генерация</tspan></text>
+<text x="1425.0" y="367" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1425.0" dy="0">опрос раз в 3 с</tspan></text>
+<rect x="1590" y="320" width="160" height="70" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1670.0" y="346" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1670.0" dy="0">Ошибка</tspan></text>
+<text x="1670.0" y="367" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1670.0" dy="0">«Повторить»</tspan></text>
+<rect x="1590" y="480" width="160" height="70" rx="16" fill="#fff" stroke="#17171C" stroke-width="1.8" />
+<text x="1670.0" y="506" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="1670.0" dy="0">Мало данных</tspan></text>
+<text x="1670.0" y="527" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1670.0" dy="0">&lt; 5 дней записей</tspan></text>
+<path d="M1505,213 L1590,213" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1522" y="192" width="50" height="20" fill="#fff" opacity="0.92"/>
+<text x="1547" y="205" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1547" dy="0">[есть]</tspan></text>
+<path d="M1425,241 L1425,320" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1365" y="266" width="57" height="36" fill="#fff" opacity="0.92"/>
+<text x="1418" y="278" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="end"><tspan x="1418" dy="0">[нет] /</tspan><tspan x="1418" dy="16">POST</tspan></text>
+<path d="M1505,330 L1615,241" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1563" y="288" width="50" height="20" fill="#fff" opacity="0.92"/>
+<text x="1567" y="300" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1567" dy="0">[DONE]</tspan></text>
+<path d="M1505,368 L1590,368" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1504" y="374" width="85" height="34" fill="#fff" opacity="0.92"/>
+<text x="1547" y="386" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1547" dy="0">[FAILED] или</tspan><tspan x="1547" dy="15">after(4 мин)</tspan></text>
+<path d="M1670,390 L1670,440 L1445,440 L1445,390" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1490" y="446" width="134" height="20" fill="#fff" opacity="0.92"/>
+<text x="1557" y="458" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1557" dy="0">«Повторить» / POST</tspan></text>
+<path d="M1345,225 L1310,225 L1310,515 L1590,515" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1382" y="495" width="136" height="20" fill="#fff" opacity="0.92"/>
+<text x="1450" y="507" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#17171C" text-anchor="middle"><tspan x="1450" dy="0">422 NOT_ENOUGH_DATA</tspan></text>
+<path d="M510,850 L840,850 L860,870 L860,950 L510,950 Z" fill="#FFFBEA" stroke="#C9B458" stroke-width="1.4"/>
+<text x="526" y="878" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="526" dy="0">Таб-бар (Календарь · Цели · Аналитика ·</tspan><tspan x="526" dy="19">Профиль) виден на Э3, Э5–Э7: из каждого</tspan><tspan x="526" dy="19">экрана есть выход в Э3. Тупиков нет.</tspan></text>
+<text x="900" y="880" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="900" dy="0">Нотация UML state machine: переход — «событие [условие] / действие».</tspan><tspan x="900" dy="20">A1–A6, E1, E2 — альтернативы спецификации UC-01 (итерация 2); A2 UC-02 — тариф FREE.</tspan><tspan x="900" dy="20">ш. — шаг спецификации. Основной поток UC-01: Э3 → Э4 → Э3 (шаги 2, 5, 7–9 — системные).</tspan><tspan x="900" dy="20">Коды ответов — из openapi.yaml итерации 6.</tspan></text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="1600" height="760"><defs><marker id="ah_6E6E74" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E6E74"/></marker><marker id="ah_C2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker><marker id="ah_1E9E55" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E9E55"/></marker><marker id="ah_3452FF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3452FF"/></marker><marker id="ah_A7A7AE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A7A7AE"/></marker><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17171C"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<text x="180.0" y="58" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="180.0" dy="0">Э1 Вход</tspan></text>
+<text x="180.0" y="79" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="180.0" dy="0">UC-03 шаги 1–2 · A1</tspan></text>
+<rect x="30" y="92" width="300" height="640" rx="34" fill="#fff" stroke="#17171C" stroke-width="2.2" />
+<rect x="156" y="152" width="48" height="48" rx="12" fill="#DEDEE2" stroke="#DEDEE2" stroke-width="1.2" />
+<text x="180" y="238" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="180" dy="0">Добро пожаловать</tspan></text>
+<text x="180" y="262" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="180" dy="0">Войдите или создайте аккаунт</tspan></text>
+<circle cx="302" cy="232" r="13" fill="#3452FF"/>
+<text x="302" y="237" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="302" dy="0">1</tspan></text>
+<text x="54" y="302" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="54" dy="0">Email</tspan></text>
+<rect x="50" y="310" width="260" height="48" rx="10" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="62" y="338.86" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#A7A7AE" text-anchor="start"><tspan x="62" dy="0">name@mail.ru</tspan></text>
+<rect x="50" y="370" width="260" height="48" rx="10" fill="#5E5E66" stroke="#5E5E66" stroke-width="1.2" />
+<text x="180.0" y="399.04" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#fff" text-anchor="middle"><tspan x="180.0" dy="0">Получить ссылку для входа</tspan></text>
+<circle cx="302" cy="314" r="13" fill="#3452FF"/>
+<text x="302" y="319" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="302" dy="0">2</tspan></text>
+<text x="180" y="452" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="180" dy="0">— или —</tspan></text>
+<rect x="50" y="468" width="260" height="48" rx="10" fill="#fff" stroke="#B9B9C0" stroke-width="1.2" />
+<text x="180.0" y="497.04" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#17171C" text-anchor="middle"><tspan x="180.0" dy="0">Войти через Telegram</tspan></text>
+<circle cx="302" cy="472" r="13" fill="#3452FF"/>
+<text x="302" y="477" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="302" dy="0">3</tspan></text>
+<text x="180" y="692" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="180" dy="0">Продолжая, вы принимаете Условия</tspan></text>
+<text x="180" y="708" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="180" dy="0">и Политику конфиденциальности</tspan></text>
+<text x="520.0" y="58" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="520.0" dy="0">Э2 Письмо отправлено</tspan></text>
+<text x="520.0" y="79" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="520.0" dy="0">UC-03 шаги 3–5</tspan></text>
+<rect x="370" y="92" width="300" height="640" rx="34" fill="#fff" stroke="#17171C" stroke-width="2.2" />
+<text x="388" y="136" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#6E6E74" text-anchor="start"><tspan x="388" dy="0">‹ Изменить email</tspan></text>
+<rect x="496" y="176" width="48" height="48" rx="12" fill="#DEDEE2" stroke="#DEDEE2" stroke-width="1.2" />
+<text x="520" y="260" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="520" dy="0">Проверьте почту</tspan></text>
+<text x="520" y="284" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="520" dy="0">Ссылка для входа отправлена</tspan></text>
+<text x="520" y="302" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="520" dy="0">на n***@mail.ru</tspan></text>
+<circle cx="642" cy="252" r="13" fill="#3452FF"/>
+<text x="642" y="257" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="642" dy="0">4</tspan></text>
+<rect x="390" y="328" width="260" height="54" rx="10" fill="#F2F2F4" stroke="#F2F2F4" stroke-width="1.2" />
+<text x="520.0" y="351.5" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#17171C" text-anchor="middle"><tspan x="520.0" dy="0">Ссылка действует 15 минут.</tspan><tspan x="520.0" dy="16">Откройте её на этом устройстве.</tspan></text>
+<circle cx="642" cy="332" r="13" fill="#3452FF"/>
+<text x="642" y="337" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="642" dy="0">5</tspan></text>
+<rect x="390" y="402" width="260" height="48" rx="10" fill="#fff" stroke="#B9B9C0" stroke-width="1.2" />
+<text x="520.0" y="430.86" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6E6E74" text-anchor="middle"><tspan x="520.0" dy="0">Отправить снова через 0:42</tspan></text>
+<circle cx="642" cy="406" r="13" fill="#3452FF"/>
+<text x="642" y="411" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="642" dy="0">6</tspan></text>
+<text x="520" y="484" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="520" dy="0">Письма нет? Проверьте «Спам»</tspan></text>
+<text x="860.0" y="58" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="860.0" dy="0">Э2 — ссылка устарела</tspan></text>
+<text x="860.0" y="79" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="860.0" dy="0">UC-03 A3 · A2</tspan></text>
+<rect x="710" y="92" width="300" height="640" rx="34" fill="#fff" stroke="#17171C" stroke-width="2.2" />
+<text x="728" y="136" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#6E6E74" text-anchor="start"><tspan x="728" dy="0">‹ Изменить email</tspan></text>
+<rect x="730" y="192" width="260" height="96" rx="10" fill="#fff" stroke="#17171C" stroke-width="2" />
+<text x="742" y="227.68" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#17171C" text-anchor="start"><tspan x="742" dy="0">⚠ Ссылка устарела</tspan><tspan x="742" dy="17">или уже использована.</tspan><tspan x="742" dy="17">Запросите новую — это быстро.</tspan></text>
+<circle cx="982" cy="196" r="13" fill="#3452FF"/>
+<text x="982" y="201" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="982" dy="0">7</tspan></text>
+<rect x="730" y="306" width="260" height="48" rx="10" fill="#5E5E66" stroke="#5E5E66" stroke-width="1.2" />
+<text x="860.0" y="335.04" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#fff" text-anchor="middle"><tspan x="860.0" dy="0">Отправить новую ссылку</tspan></text>
+<text x="860" y="388" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="860" dy="0">— или —</tspan></text>
+<rect x="730" y="404" width="260" height="48" rx="10" fill="#fff" stroke="#B9B9C0" stroke-width="1.2" />
+<text x="860.0" y="433.04" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#17171C" text-anchor="middle"><tspan x="860.0" dy="0">Войти через Telegram</tspan></text>
+<circle cx="982" cy="408" r="13" fill="#3452FF"/>
+<text x="982" y="413" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="982" dy="0">8</tspan></text>
+<circle cx="1073" cy="72" r="13" fill="#3452FF"/>
+<text x="1073" y="77" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1073" dy="0">1</tspan></text>
+<text x="1096" y="77" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.799999999999999" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="1096" dy="0">Вход и регистрация — один путь</tspan></text>
+<text x="1096" y="97" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="1096" dy="0">новичку не нужно выбирать: аккаунт</tspan><tspan x="1096" dy="20">создаётся при первом входе (UC-03 A1)</tspan></text>
+<circle cx="1073" cy="146" r="13" fill="#3452FF"/>
+<text x="1073" y="151" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1073" dy="0">2</tspan></text>
+<text x="1096" y="151" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.799999999999999" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="1096" dy="0">Без пароля: email → ссылка</tspan></text>
+<text x="1096" y="171" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="1096" dy="0">нечего придумывать и вспоминать (эвр. 6,</tspan><tspan x="1096" dy="20">WCAG 3.3.8); подпись поля видна всегда (3.3.2)</tspan></text>
+<circle cx="1073" cy="220" r="13" fill="#3452FF"/>
+<text x="1073" y="225" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1073" dy="0">3</tspan></text>
+<text x="1096" y="225" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.799999999999999" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="1096" dy="0">Telegram — второй способ</tspan></text>
+<text x="1096" y="245" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="1096" dy="0">для тех, кто уже в Telegram; подпись</tspan><tspan x="1096" dy="20">проверяет сервер (UC-03 A2)</tspan></text>
+<circle cx="1073" cy="294" r="13" fill="#3452FF"/>
+<text x="1073" y="299" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1073" dy="0">4</tspan></text>
+<text x="1096" y="299" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.799999999999999" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="1096" dy="0">Куда отправили — замаскировано</tspan></text>
+<text x="1096" y="319" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="1096" dy="0">видно, что адрес верный; «Изменить email»</tspan><tspan x="1096" dy="20">— выход без тупика (эвр. 3)</tspan></text>
+<circle cx="1073" cy="368" r="13" fill="#3452FF"/>
+<text x="1073" y="373" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1073" dy="0">5</tspan></text>
+<text x="1096" y="373" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.799999999999999" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="1096" dy="0">Срок ссылки — заранее</tspan></text>
+<text x="1096" y="393" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="1096" dy="0">15 минут из UC-03: пользователь знает,</tspan><tspan x="1096" dy="20">сколько у него времени (эвр. 1)</tspan></text>
+<circle cx="1073" cy="442" r="13" fill="#3452FF"/>
+<text x="1073" y="447" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1073" dy="0">6</tspan></text>
+<text x="1096" y="447" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.799999999999999" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="1096" dy="0">Таймер повтора</tspan></text>
+<text x="1096" y="467" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="1096" dy="0">лимит 429 на /auth/magic-links, но</tspan><tspan x="1096" dy="20">видно, когда можно снова (эвр. 1)</tspan></text>
+<circle cx="1073" cy="516" r="13" fill="#3452FF"/>
+<text x="1073" y="521" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1073" dy="0">7</tspan></text>
+<text x="1096" y="521" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.799999999999999" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="1096" dy="0">Ошибка без кода и без обвинения</tspan></text>
+<text x="1096" y="541" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="1096" dy="0">401 LINK_EXPIRED → что случилось и</tspan><tspan x="1096" dy="20">что сделать (эвр. 9, WCAG 3.3.1)</tspan></text>
+<circle cx="1073" cy="590" r="13" fill="#3452FF"/>
+<text x="1073" y="595" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1073" dy="0">8</tspan></text>
+<text x="1096" y="595" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.799999999999999" font-weight="700" fill="#17171C" text-anchor="start"><tspan x="1096" dy="0">Выход из ошибки — два пути</tspan></text>
+<text x="1096" y="615" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="1096" dy="0">новая ссылка или Telegram; после входа —</tspan><tspan x="1096" dy="20">returnTo на исходный экран (E2 UC-01)</tspan></text>
+</svg>

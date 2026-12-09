@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 760" width="1800" height="760"><defs><marker id="ah_A7A7AE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A7A7AE"/></marker><marker id="ah_1E9E55" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E9E55"/></marker><marker id="ah_6E6E74" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E6E74"/></marker><marker id="ah_C2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker><marker id="ah_3452FF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3452FF"/></marker><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17171C"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<circle cx="70" cy="300" r="16" fill="#fff" stroke="#17171C" stroke-width="1.8"/><path d="M70,316 L70,356 M44,330 L96,330 M70,356 L50,390 M70,356 L90,390" stroke="#17171C" stroke-width="1.8" fill="none"/>
+<text x="70" y="414" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#17171C" text-anchor="middle"><tspan x="70" dy="0">Пользователь</tspan></text>
+<rect x="150" y="40" width="760" height="690" rx="10" fill="#FAFAFB" stroke="#17171C" stroke-width="1.6" />
+<rect x="150" y="14" width="220" height="28" rx="4" fill="#FAFAFB" stroke="#17171C" stroke-width="1.6" />
+<text x="162" y="34" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#17171C" text-anchor="start"><tspan x="162" dy="0">ui  (boundary, клиент)</tspan></text>
+<rect x="180" y="70" width="330" height="131" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="345.0" y="88" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="345.0" dy="0">«boundary»</tspan></text>
+<text x="345.0" y="108" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="345.0" dy="0">LoginPage</tspan></text>
+<line x1="180" x2="510" y1="120" y2="120" stroke="#17171C"/>
+<text x="190" y="139" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="190" dy="0">- email: string</tspan></text>
+<line x1="180" x2="510" y1="149" y2="149" stroke="#17171C"/>
+<text x="190" y="168" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="190" dy="0">+ requestMagicLink(email)</tspan><tspan x="190" dy="19">+ loginTelegram(widgetData)</tspan></text>
+<rect x="180" y="230" width="330" height="150" rx="6" fill="#EEF1FF" stroke="#3452FF" stroke-width="1.6" />
+<text x="345.0" y="248" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="345.0" dy="0">«boundary»</tspan></text>
+<text x="345.0" y="268" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="345.0" dy="0">CalendarPage</tspan></text>
+<line x1="180" x2="510" y1="280" y2="280" stroke="#17171C"/>
+<text x="190" y="299" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="190" dy="0">- day: LocalDate</tspan><tspan x="190" dy="19">- view: DAY | WEEK</tspan></text>
+<line x1="180" x2="510" y1="328" y2="328" stroke="#17171C"/>
+<text x="190" y="347" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="190" dy="0">+ openDay(date)</tspan><tspan x="190" dy="19">+ openReport(period)</tspan></text>
+<rect x="180" y="400" width="330" height="150" rx="6" fill="#EEF1FF" stroke="#3452FF" stroke-width="1.6" />
+<text x="345.0" y="418" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="345.0" dy="0">«boundary»</tspan></text>
+<text x="345.0" y="438" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="345.0" dy="0">EntryDialog</tspan></text>
+<line x1="180" x2="510" y1="450" y2="450" stroke="#17171C"/>
+<text x="190" y="469" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="190" dy="0">- field: TrackerField</tspan><tspan x="190" dy="19">- value: string</tspan></text>
+<line x1="180" x2="510" y1="498" y2="498" stroke="#17171C"/>
+<text x="190" y="517" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="190" dy="0">+ save()</tspan><tspan x="190" dy="19">+ clear()</tspan></text>
+<rect x="180" y="570" width="330" height="150" rx="6" fill="#EEF1FF" stroke="#3452FF" stroke-width="1.6" />
+<text x="345.0" y="588" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="345.0" dy="0">«boundary»</tspan></text>
+<text x="345.0" y="608" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="345.0" dy="0">ReportPage</tspan></text>
+<line x1="180" x2="510" y1="620" y2="620" stroke="#17171C"/>
+<text x="190" y="639" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="190" dy="0">- period: Period</tspan><tspan x="190" dy="19">- state: LOADING|READY|…</tspan></text>
+<line x1="180" x2="510" y1="668" y2="668" stroke="#17171C"/>
+<text x="190" y="687" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="190" dy="0">+ retry()</tspan><tspan x="190" dy="19">+ markRead()</tspan></text>
+<rect x="560" y="120" width="320" height="112" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="720.0" y="138" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="720.0" dy="0">«boundary»</tspan></text>
+<text x="720.0" y="158" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="720.0" dy="0">ProPaywall</tspan></text>
+<line x1="560" x2="880" y1="170" y2="170" stroke="#17171C"/>
+<text x="570" y="189" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="570" dy="0">- feature: string</tspan></text>
+<line x1="560" x2="880" y1="199" y2="199" stroke="#17171C"/>
+<text x="570" y="218" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="570" dy="0">+ goToPricing()</tspan></text>
+<rect x="560" y="300" width="320" height="112" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="720.0" y="318" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="720.0" dy="0">«boundary»</tspan></text>
+<text x="720.0" y="338" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="720.0" dy="0">OfflineQueue</tspan></text>
+<line x1="560" x2="880" y1="350" y2="350" stroke="#17171C"/>
+<text x="570" y="369" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="570" dy="0">- pending: SaveEntryRequest[]</tspan></text>
+<line x1="560" x2="880" y1="379" y2="379" stroke="#17171C"/>
+<text x="570" y="398" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="570" dy="0">+ flush()</tspan></text>
+<rect x="560" y="470" width="320" height="150" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="720.0" y="488" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="720.0" dy="0">«boundary»</tspan></text>
+<text x="720.0" y="508" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="720.0" dy="0">ApiClient</tspan></text>
+<line x1="560" x2="880" y1="520" y2="520" stroke="#17171C"/>
+<text x="570" y="539" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="570" dy="0">сгенерирован из openapi.yaml</tspan></text>
+<line x1="560" x2="880" y1="549" y2="549" stroke="#17171C"/>
+<text x="570" y="568" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="570" dy="0">+ saveEntry(…): SaveResult</tspan><tspan x="570" dy="19">+ requestSummary(…): SummaryJob</tspan><tspan x="570" dy="19">+ getSummaryJob(id)</tspan></text>
+<text x="560" y="690" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="560" dy="0">Правило: страница не содержит бизнес-правил</tspan><tspan x="560" dy="18">и не знает о сущностях — только DTO из ApiClient</tspan></text>
+<rect x="960" y="40" width="820" height="690" rx="10" fill="#fff" stroke="#A7A7AE" stroke-width="1.4" stroke-dasharray="7 5" />
+<text x="980" y="66" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#6E6E74" text-anchor="start"><tspan x="980" dy="0">Сервер — из итераций 4–6 (без изменений)</tspan></text>
+<rect x="985" y="110" width="235" height="83" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="1102.5" y="128" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1102.5" dy="0">«control»</tspan></text>
+<text x="1102.5" y="148" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="1102.5" dy="0">TrackerController</tspan></text>
+<line x1="985" x2="1220" y1="160" y2="160" stroke="#17171C"/>
+<text x="995" y="179" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="995" dy="0">+ saveEntry(id, date, req)</tspan></text>
+<rect x="985" y="330" width="235" height="102" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="1102.5" y="348" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1102.5" dy="0">«control»</tspan></text>
+<text x="1102.5" y="368" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="1102.5" dy="0">SummaryController</tspan></text>
+<line x1="985" x2="1220" y1="380" y2="380" stroke="#17171C"/>
+<text x="995" y="399" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="995" dy="0">+ requestSummary(req)</tspan><tspan x="995" dy="19">+ getJob(jobId)</tspan></text>
+<rect x="1250" y="110" width="255" height="83" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="1377.5" y="128" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1377.5" dy="0">«control»</tspan></text>
+<text x="1377.5" y="148" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="1377.5" dy="0">TrackerServiceImpl</tspan></text>
+<line x1="1250" x2="1505" y1="160" y2="160" stroke="#17171C"/>
+<text x="1260" y="179" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1260" dy="0">+ saveEntry(…) @Transactional</tspan></text>
+<rect x="1250" y="330" width="255" height="83" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="1377.5" y="348" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1377.5" dy="0">«control»</tspan></text>
+<text x="1377.5" y="368" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="1377.5" dy="0">AnalyticsServiceImpl</tspan></text>
+<line x1="1250" x2="1505" y1="380" y2="380" stroke="#17171C"/>
+<text x="1260" y="399" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1260" dy="0">+ requestSummary(…)</tspan></text>
+<rect x="1560" y="90" width="205" height="83" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="1662.5" y="108" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1662.5" dy="0">«entity»</tspan></text>
+<text x="1662.5" y="128" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="1662.5" dy="0">Запись (Entry)</tspan></text>
+<line x1="1560" x2="1765" y1="140" y2="140" stroke="#17171C"/>
+<text x="1570" y="159" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1570" dy="0">- date, status, values</tspan></text>
+<rect x="1560" y="215" width="205" height="83" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="1662.5" y="233" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1662.5" dy="0">«entity»</tspan></text>
+<text x="1662.5" y="253" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="1662.5" dy="0">Стрик (Streak)</tspan></text>
+<line x1="1560" x2="1765" y1="265" y2="265" stroke="#17171C"/>
+<text x="1570" y="284" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1570" dy="0">- current, best</tspan></text>
+<rect x="1560" y="340" width="205" height="83" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="1662.5" y="358" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1662.5" dy="0">«entity»</tspan></text>
+<text x="1662.5" y="378" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="1662.5" dy="0">AI-сводка</tspan></text>
+<line x1="1560" x2="1765" y1="390" y2="390" stroke="#17171C"/>
+<text x="1570" y="409" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1570" dy="0">- text, insights, advice</tspan></text>
+<rect x="1560" y="465" width="205" height="83" rx="6" fill="#fff" stroke="#17171C" stroke-width="1.6" />
+<text x="1662.5" y="483" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6E6E74" text-anchor="middle"><tspan x="1662.5" dy="0">«entity»</tspan></text>
+<text x="1662.5" y="503" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#17171C" text-anchor="middle"><tspan x="1662.5" dy="0">Подписка</tspan></text>
+<line x1="1560" x2="1765" y1="515" y2="515" stroke="#17171C"/>
+<text x="1570" y="534" font-family="'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="400" fill="#17171C" text-anchor="start"><tspan x="1570" dy="0">- tariff, activeUntil</tspan></text>
+<path d="M100,330 L180,300" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M100,340 L180,130" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M345,336 L345,400" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="355" y="375" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="355" dy="0">открывает</tspan></text>
+<path d="M510,460 L560,520" fill="none" stroke="#17171C" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<path d="M510,620 L560,580" fill="none" stroke="#17171C" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<path d="M510,290 L560,180" fill="none" stroke="#17171C" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<path d="M720,380 L720,470" fill="none" stroke="#17171C" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="730" y="430" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="730" dy="0">«use»</tspan></text>
+<path d="M880,540 L985,150" fill="none" stroke="#3452FF" stroke-width="1.6" marker-end="url(#ah_3452FF)"/>
+<path d="M880,560 L985,370" fill="none" stroke="#3452FF" stroke-width="1.6" marker-end="url(#ah_3452FF)"/>
+<rect x="896" y="458" width="92" height="36" fill="#fff" opacity="0.92"/>
+<text x="900" y="470" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3452FF" text-anchor="start"><tspan x="900" dy="0">HTTPS</tspan><tspan x="900" dy="16">REST /api/v1</tspan></text>
+<path d="M1220,150 L1250,150" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1220,370 L1250,370" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1505,140 L1560,130" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1505,160 L1560,250" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1505,180 L1560,490" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1505,370 L1560,380" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1505,390 L1560,505" fill="none" stroke="#17171C" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="990" y="620" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E74" text-anchor="start"><tspan x="990" dy="0">Цепочка UC-01: Пользователь → CalendarPage → EntryDialog → ApiClient →</tspan><tspan x="990" dy="19">TrackerController → TrackerServiceImpl → Запись, Стрик.</tspan><tspan x="990" dy="19">Актер говорит только с boundary; boundary не обращается к entity (лекция 4, сл. 35).</tspan></text>
+</svg>
