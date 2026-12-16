@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4400 2140" width="4400" height="2140" font-family="Manrope, Helvetica Neue, Arial, sans-serif">
+<rect x="16" y="16" width="4368" height="2108" fill="none" stroke="#0D0D10" stroke-width="2"/>
+<path d="M16 16 H771 V46 L755 62 H16 Z" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="32" y="47" font-size="22" font-weight="700" fill="#0D0D10">deployment Progressly · целевая схема (масштабирование)</text>
+<path d="M70 600 L96 574 H956 V1034 L930 1060 M930 600 L956 574" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="70" y="600" width="860" height="460" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="92" y="636" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«device»</text>
+<text x="92" y="668" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">Смартфон или ноутбук</text>
+<path d="M120 730 L146 704 H906 V984 L880 1010 M880 730 L906 704" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="120" y="730" width="760" height="280" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="142" y="766" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«executionEnvironment»</text>
+<text x="142" y="798" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">Браузер</text>
+<path d="M1150 180 L1176 154 H2676 V1014 L2650 1040 M2650 180 L2676 154" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="1150" y="180" width="1500" height="860" fill="#FAFAF7" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1172" y="216" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«device»</text>
+<text x="1172" y="248" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">Сервер приложений 1 {ОС = Linux}</text>
+<path d="M1200 330 L1226 304 H2626 V564 L2600 590 M2600 330 L2626 304" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="1200" y="330" width="1400" height="260" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1222" y="366" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«container»</text>
+<text x="1222" y="398" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">nginx 1.27 · балансировщик</text>
+<path d="M1200 700 L1226 674 H1886 V974 L1860 1000 M1860 700 L1886 674" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="1200" y="700" width="660" height="300" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1222" y="736" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«container»</text>
+<text x="1222" y="768" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">api #1</text>
+<path d="M1940 700 L1966 674 H2626 V974 L2600 1000 M2600 700 L2626 674" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="1940" y="700" width="660" height="300" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1962" y="736" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«container»</text>
+<text x="1962" y="768" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">worker #1</text>
+<path d="M1150 1200 L1176 1174 H2676 V1674 L2650 1700 M2650 1200 L2676 1174" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="1150" y="1200" width="1500" height="500" fill="#FAFAF7" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1172" y="1236" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«device»</text>
+<text x="1172" y="1268" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">Сервер приложений 2 {ОС = Linux}</text>
+<path d="M1200 1330 L1226 1304 H1886 V1604 L1860 1630 M1860 1330 L1886 1304" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="1200" y="1330" width="660" height="300" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1222" y="1366" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«container»</text>
+<text x="1222" y="1398" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">api #2</text>
+<path d="M1940 1330 L1966 1304 H2626 V1604 L2600 1630 M2600 1330 L2626 1304" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="1940" y="1330" width="660" height="300" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1962" y="1366" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«container»</text>
+<text x="1962" y="1398" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">worker #2</text>
+<path d="M2950 1150 L2976 1124 H4026 V1684 L4000 1710 M4000 1150 L4026 1124" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="2950" y="1150" width="1050" height="560" fill="#FAFAF7" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2972" y="1186" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«device»</text>
+<text x="2972" y="1218" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">Сервер БД {ОС = Linux}</text>
+<path d="M3000 1290 L3026 1264 H3976 V1624 L3950 1650 M3950 1290 L3976 1264" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="3000" y="1290" width="950" height="360" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="3022" y="1326" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«executionEnvironment»</text>
+<text x="3022" y="1358" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">PostgreSQL 17</text>
+<path d="M2950 180 L2976 154 H4026 V354 L4000 380 M4000 180 L4026 154" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="2950" y="180" width="1050" height="200" fill="#F1F1EC" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2972" y="216" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«external system»</text>
+<text x="2972" y="248" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">YooKassa</text>
+<path d="M2950 520 L2976 494 H4026 V694 L4000 720 M4000 520 L4026 494" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="2950" y="520" width="1050" height="200" fill="#F1F1EC" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2972" y="556" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«external system»</text>
+<text x="2972" y="588" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">Telegram Bot API · SMTP</text>
+<path d="M2950 1850 L2976 1824 H4026 V2024 L4000 2050 M4000 1850 L4026 1824" fill="#E9E9E3" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="2950" y="1850" width="1050" height="200" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2972" y="1886" text-anchor="start" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«device»</text>
+<text x="2972" y="1918" text-anchor="start" font-size="25" font-weight="700" fill="#0D0D10">GPU-сервер · Ollama · qwen2.5</text>
+<path d="M930 780 L1060 780 L1060 460 L1200 460" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M1182.0 468.7 L1200.0 460.0 L1182.0 451.3" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1530 590 L1530 700" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M1521.3 682.0 L1530.0 700.0 L1538.7 682.0" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 540 L1100 540 L1100 1480 L1200 1480" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M1182.0 1488.7 L1200.0 1480.0 L1182.0 1471.3" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2650 900 L2800 900 L2800 1300 L2950 1300" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M2650 1450 L2950 1450" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M2650 280 L2950 280" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M2650 620 L2950 620" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M2650 1650 L2800 1650 L2800 1950 L2950 1950" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M2932.0 1958.7 L2950.0 1950.0 L2932.0 1941.3" fill="none" stroke="#0D0D10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="220" y="841" width="560" height="118" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M740.0 853.0 H758.0 L766.0 861.0 V885.0 H740.0 Z M758.0 853.0 V861.0 H766.0" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="500" y="873" text-anchor="middle" font-size="17" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«artifact»</text>
+<text x="500" y="903" text-anchor="middle" font-size="23" font-weight="700" fill="#0D0D10">progressly-web</text>
+<text x="500" y="933" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74">SPA, офлайн-очередь</text>
+<rect x="1640" y="441" width="520" height="118" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M2120.0 453.0 H2138.0 L2146.0 461.0 V485.0 H2120.0 Z M2138.0 453.0 V461.0 H2146.0" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="1900" y="473" text-anchor="middle" font-size="17" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«artifact»</text>
+<text x="1900" y="503" text-anchor="middle" font-size="23" font-weight="700" fill="#0D0D10">nginx.conf</text>
+<text x="1900" y="533" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74">upstream api: 2 экземпляра</text>
+<rect x="1280" y="821" width="500" height="118" fill="#EEF1FF" stroke="#3452FF" stroke-width="2.4"/>
+<path d="M1740.0 833.0 H1758.0 L1766.0 841.0 V865.0 H1740.0 Z M1758.0 833.0 V841.0 H1766.0" fill="#fff" stroke="#3452FF" stroke-width="2"/>
+<text x="1530" y="853" text-anchor="middle" font-size="17" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«artifact»</text>
+<text x="1530" y="883" text-anchor="middle" font-size="23" font-weight="700" fill="#0D0D10">progressly.jar</text>
+<text x="1530" y="913" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74">профиль api</text>
+<rect x="2020" y="821" width="500" height="118" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M2480.0 833.0 H2498.0 L2506.0 841.0 V865.0 H2480.0 Z M2498.0 833.0 V841.0 H2506.0" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2270" y="853" text-anchor="middle" font-size="17" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«artifact»</text>
+<text x="2270" y="883" text-anchor="middle" font-size="23" font-weight="700" fill="#0D0D10">progressly.jar</text>
+<text x="2270" y="913" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74">профиль worker</text>
+<rect x="1280" y="1451" width="500" height="118" fill="#EEF1FF" stroke="#3452FF" stroke-width="2.4"/>
+<path d="M1740.0 1463.0 H1758.0 L1766.0 1471.0 V1495.0 H1740.0 Z M1758.0 1463.0 V1471.0 H1766.0" fill="#fff" stroke="#3452FF" stroke-width="2"/>
+<text x="1530" y="1483" text-anchor="middle" font-size="17" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«artifact»</text>
+<text x="1530" y="1513" text-anchor="middle" font-size="23" font-weight="700" fill="#0D0D10">progressly.jar</text>
+<text x="1530" y="1543" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74">профиль api</text>
+<rect x="2020" y="1451" width="500" height="118" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M2480.0 1463.0 H2498.0 L2506.0 1471.0 V1495.0 H2480.0 Z M2498.0 1463.0 V1471.0 H2506.0" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="2270" y="1483" text-anchor="middle" font-size="17" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«artifact»</text>
+<text x="2270" y="1513" text-anchor="middle" font-size="23" font-weight="700" fill="#0D0D10">progressly.jar</text>
+<text x="2270" y="1543" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74">профиль worker</text>
+<rect x="3155" y="1421" width="640" height="118" fill="#FFFFFF" stroke="#0D0D10" stroke-width="2.4"/>
+<path d="M3755.0 1433.0 H3773.0 L3781.0 1441.0 V1465.0 H3755.0 Z M3773.0 1433.0 V1441.0 H3781.0" fill="#fff" stroke="#0D0D10" stroke-width="2"/>
+<text x="3475" y="1453" text-anchor="middle" font-size="17" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«artifact»</text>
+<text x="3475" y="1483" text-anchor="middle" font-size="23" font-weight="700" fill="#0D0D10">БД progressly</text>
+<text x="3475" y="1513" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74">архив WAL → хранилище копий</text>
+<path d="M70 1200 H908 L930 1222 V1466 H70 Z M908 1200 V1222 H930" fill="#FFFBEA" stroke="#0D0D10" stroke-width="2"/>
+<text x="90" y="1236" text-anchor="start" font-size="24" font-weight="400" fill="#0D0D10">Целевая схема — НЕ реализована.</text>
+<text x="90" y="1266" text-anchor="start" font-size="24" font-weight="400" fill="#0D0D10">Шаг 1: вынести БД (ADR-002 — одна БД).</text>
+<text x="90" y="1296" text-anchor="start" font-size="24" font-weight="400" fill="#0D0D10">Шаг 2: второй экземпляр api и worker.</text>
+<text x="90" y="1326" text-anchor="start" font-size="24" font-weight="400" fill="#0D0D10">Worker масштабируется без изменений:</text>
+<text x="90" y="1356" text-anchor="start" font-size="24" font-weight="400" fill="#0D0D10">задачи берутся FOR UPDATE SKIP LOCKED.</text>
+<text x="90" y="1386" text-anchor="start" font-size="24" font-weight="400" fill="#0D0D10">Сессии в БД — api без состояния.</text>
+<text x="90" y="1416" text-anchor="start" font-size="24" font-weight="400" fill="#0D0D10">Цена: сетевая задержка JDBC и</text>
+<text x="90" y="1446" text-anchor="start" font-size="24" font-weight="400" fill="#0D0D10">защита канала 5432 (TLS, firewall).</text>
+<rect x="987" y="620" width="145" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="1060" y="648" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«HTTPS 443»</text>
+<rect x="1457" y="626" width="145" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="1530" y="654" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«HTTP 8080»</text>
+<rect x="1027" y="1100" width="145" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="1100" y="1128" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«HTTP 8080»</text>
+<rect x="2705" y="1060" width="190" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2800" y="1088" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«TCP 5432, TLS»</text>
+<rect x="2705" y="1510" width="190" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2800" y="1538" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«TCP 5432, TLS»</text>
+<rect x="2727" y="354" width="145" height="93" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2800" y="382" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«HTTPS 443»</text>
+<text x="2800" y="408" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">платёж,</text>
+<text x="2800" y="436" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">webhook</text>
+<rect x="2750" y="660" width="100" height="39" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2800" y="688" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«HTTPS»</text>
+<rect x="2722" y="1767" width="156" height="66" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+<text x="2800" y="1795" text-anchor="middle" font-size="18" font-weight="400" fill="#6E6E74" font-family="JetBrains Mono, monospace">«HTTP 11434»</text>
+<text x="2800" y="1822" text-anchor="middle" font-size="20" font-weight="400" fill="#0D0D10">worker</text>
+</svg>
