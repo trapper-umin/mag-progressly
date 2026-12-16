@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3420 2120" width="3420" height="2120" font-family="Manrope, Helvetica Neue, Arial, sans-serif">
+<rect x="540" y="290" width="2440" height="1520" rx="10" fill="none" stroke="#0D0D10" stroke-width="3"/>
+<text x="2940" y="352" text-anchor="end" font-size="40" font-weight="700" fill="#0D0D10">Progressly</text>
+<line x1="242.4" y1="813.2" x2="743.3" y2="437.5" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="249.8" y1="825.1" x2="713.9" y2="593.1" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="255.7" y1="841.1" x2="662.0" y2="739.5" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="258.0" y1="860.0" x2="615.0" y2="860.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="255.7" y1="878.9" x2="662.0" y2="980.5" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="249.8" y1="894.9" x2="713.9" y2="1126.9" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="242.4" y1="906.8" x2="743.3" y2="1282.5" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="256.9" y1="1596.8" x2="641.8" y2="1530.6" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="258.0" y1="1610.0" x2="1555.0" y2="1610.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="256.9" y1="1623.2" x2="641.8" y2="1689.4" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="3106.0" y1="675.3" x2="2837.8" y2="585.9" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="3102.0" y1="700.0" x2="2905.0" y2="700.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="3106.0" y1="724.7" x2="2837.8" y2="814.1" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="3102.0" y1="1020.0" x2="2905.0" y2="1020.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="180.0" y1="1532.0" x2="180.0" y2="964.0" stroke="#0D0D10" stroke-width="2.6"/>
+<path d="M180.0 938.0 L165.0 972.0 L195.0 972.0 Z" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="1114.3" y1="192.0" x2="907.7" y2="324.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="1684.2" y1="168.5" x2="979.4" y2="341.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="1244.7" y1="193.5" x2="1675.9" y2="483.5" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="1760.0" y1="228.0" x2="1760.0" y2="478.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="2191.8" y1="1888.7" x2="1807.5" y2="1400.3" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="3102.0" y1="1340.0" x2="2905.0" y2="1340.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="820.0" y1="1872.0" x2="820.0" y2="1782.0" stroke="#0D0D10" stroke-width="2.6"/>
+<line x1="1025.0" y1="540.0" x2="1555.0" y2="540.0" stroke="#0D0D10" stroke-width="2.6" stroke-dasharray="16 11"/>
+<path d="M1527.4 551.7 L1555.0 540.0 L1527.4 528.3" fill="none" stroke="#0D0D10" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1226" y="521.0" width="128" height="34" rx="6" fill="#fff" opacity="0.95"/>
+<text x="1290.0" y="547.0" text-anchor="middle" font-size="22" font-family="JetBrains Mono, monospace" fill="#6E6E74">«include»</text>
+<line x1="2495.0" y1="540.0" x2="1965.0" y2="540.0" stroke="#0D0D10" stroke-width="2.6" stroke-dasharray="16 11"/>
+<path d="M1992.6 528.3 L1965.0 540.0 L1992.6 551.7" fill="none" stroke="#0D0D10" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="2166" y="521.0" width="128" height="34" rx="6" fill="#fff" opacity="0.95"/>
+<text x="2230.0" y="547.0" text-anchor="middle" font-size="22" font-family="JetBrains Mono, monospace" fill="#6E6E74">«include»</text>
+<line x1="1687.3" y1="1552.0" x2="892.7" y2="918.0" stroke="#0D0D10" stroke-width="2.6" stroke-dasharray="16 11"/>
+<path d="M921.5 926.1 L892.7 918.0 L907.0 944.3" fill="none" stroke="#0D0D10" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1232" y="1216.0" width="116" height="34" rx="6" fill="#fff" opacity="0.95"/>
+<text x="1290.0" y="1242.0" text-anchor="middle" font-size="22" font-family="JetBrains Mono, monospace" fill="#6E6E74">«extend»</text>
+<line x1="1025.0" y1="1340.0" x2="1555.0" y2="1340.0" stroke="#0D0D10" stroke-width="2.6" stroke-dasharray="16 11"/>
+<path d="M1527.4 1351.7 L1555.0 1340.0 L1527.4 1328.3" fill="none" stroke="#0D0D10" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1226" y="1321.0" width="128" height="34" rx="6" fill="#fff" opacity="0.95"/>
+<text x="1290.0" y="1347.0" text-anchor="middle" font-size="22" font-family="JetBrains Mono, monospace" fill="#6E6E74">«include»</text>
+<line x1="2495.0" y1="1340.0" x2="1965.0" y2="1340.0" stroke="#0D0D10" stroke-width="2.6" stroke-dasharray="16 11"/>
+<path d="M1992.6 1328.3 L1965.0 1340.0 L1992.6 1351.7" fill="none" stroke="#0D0D10" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="2166" y="1321.0" width="128" height="34" rx="6" fill="#fff" opacity="0.95"/>
+<text x="2230.0" y="1347.0" text-anchor="middle" font-size="22" font-family="JetBrains Mono, monospace" fill="#6E6E74">«include»</text>
+<line x1="2495.0" y1="1500.0" x2="1025.0" y2="1500.0" stroke="#0D0D10" stroke-width="2.6" stroke-dasharray="16 11"/>
+<path d="M1052.6 1488.3 L1025.0 1500.0 L1052.6 1511.7" fill="none" stroke="#0D0D10" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1702" y="1481.0" width="116" height="34" rx="6" fill="#fff" opacity="0.95"/>
+<text x="1760.0" y="1507.0" text-anchor="middle" font-size="22" font-family="JetBrains Mono, monospace" fill="#6E6E74">«extend»</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="180" cy="808" r="25" fill="#fff"/><path d="M180 833 V880 M140 852 H220 M180 880 L150 924 M180 880 L210 924"/></g>
+<text x="180" y="756" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">Пользователь</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="180" cy="1558" r="25" fill="#fff"/><path d="M180 1583 V1630 M140 1602 H220 M180 1630 L150 1674 M180 1630 L210 1674"/></g>
+<text x="180" y="1474" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">Платящий</text>
+<text x="180" y="1506" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">пользователь</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="3180" cy="648" r="25" fill="#fff"/><path d="M3180 673 V720 M3140 692 H3220 M3180 720 L3150 764 M3180 720 L3210 764"/></g>
+<text x="3180" y="804" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">Продукт-овнер</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="3180" cy="968" r="25" fill="#fff"/><path d="M3180 993 V1040 M3140 1012 H3220 M3180 1040 L3150 1084 M3180 1040 L3210 1084"/></g>
+<text x="3180" y="1124" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">Разработчик</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="1180" cy="98" r="25" fill="#fff"/><path d="M1180 123 V170 M1140 142 H1220 M1180 170 L1150 214 M1180 170 L1210 214"/></g>
+<text x="1180" y="254" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">Telegram Bot API</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="1760" cy="98" r="25" fill="#fff"/><path d="M1760 123 V170 M1720 142 H1800 M1760 170 L1730 214 M1760 170 L1790 214"/></g>
+<text x="1760" y="254" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">SMTP-сервер</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="3180" cy="1288" r="25" fill="#fff"/><path d="M3180 1313 V1360 M3140 1332 H3220 M3180 1360 L3150 1404 M3180 1360 L3210 1404"/></g>
+<text x="3180" y="1444" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">Планировщик</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="2240" cy="1898" r="25" fill="#fff"/><path d="M2240 1923 V1970 M2200 1942 H2280 M2240 1970 L2210 2014 M2240 1970 L2270 2014"/></g>
+<text x="2240" y="2054" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">YooKassa</text>
+<g stroke="#0D0D10" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="820" cy="1898" r="25" fill="#fff"/><path d="M820 1923 V1970 M780 1942 H860 M820 1970 L790 2014 M820 1970 L850 2014"/></g>
+<text x="820" y="2054" text-anchor="middle" font-size="28" font-weight="600" fill="#0D0D10">AI qwen2.5</text>
+<ellipse cx="820" cy="380" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="390" text-anchor="middle" font-size="28" fill="#0D0D10">Войти в систему</text>
+<ellipse cx="820" cy="540" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="550" text-anchor="middle" font-size="28" fill="#0D0D10">Получать уведомления</text>
+<ellipse cx="820" cy="700" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="710" text-anchor="middle" font-size="28" fill="#0D0D10">Конструировать трекер</text>
+<ellipse cx="820" cy="860" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="870" text-anchor="middle" font-size="28" fill="#0D0D10">Заполнять трекер</text>
+<ellipse cx="820" cy="1020" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="1030" text-anchor="middle" font-size="28" fill="#0D0D10">Управлять целями</text>
+<ellipse cx="820" cy="1180" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="1174" text-anchor="middle" font-size="28" fill="#0D0D10">Просматривать прогресс</text>
+<text x="820" y="1206" text-anchor="middle" font-size="28" fill="#0D0D10">и аналитику</text>
+<ellipse cx="820" cy="1340" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="1350" text-anchor="middle" font-size="28" fill="#0D0D10">Оформить подписку</text>
+<ellipse cx="820" cy="1500" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="1510" text-anchor="middle" font-size="28" fill="#0D0D10">Управлять подпиской</text>
+<ellipse cx="820" cy="1720" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="820" y="1730" text-anchor="middle" font-size="28" fill="#0D0D10">Получать AI-сводки</text>
+<ellipse cx="1760" cy="540" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1760" y="550" text-anchor="middle" font-size="28" fill="#0D0D10">Доставить уведомление</text>
+<ellipse cx="1760" cy="1340" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1760" y="1350" text-anchor="middle" font-size="28" fill="#0D0D10">Оплатить подписку</text>
+<ellipse cx="1760" cy="1610" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="1760" y="1620" text-anchor="middle" font-size="28" fill="#0D0D10">Восстановить стрик</text>
+<ellipse cx="2700" cy="540" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2700" y="534" text-anchor="middle" font-size="28" fill="#0D0D10">Отправлять массовые</text>
+<text x="2700" y="566" text-anchor="middle" font-size="28" fill="#0D0D10">уведомления</text>
+<ellipse cx="2700" cy="700" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2700" y="710" text-anchor="middle" font-size="28" fill="#0D0D10">Просматривать метрики</text>
+<ellipse cx="2700" cy="860" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2700" y="870" text-anchor="middle" font-size="28" fill="#0D0D10">Просматривать обращения</text>
+<ellipse cx="2700" cy="1020" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2700" y="1030" text-anchor="middle" font-size="28" fill="#0D0D10">Просматривать логи</text>
+<ellipse cx="2700" cy="1340" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2700" y="1350" text-anchor="middle" font-size="28" fill="#0D0D10">Автопродление подписки</text>
+<ellipse cx="2700" cy="1500" rx="205" ry="62" fill="#fff" stroke="#0D0D10" stroke-width="2.6"/>
+<text x="2700" y="1510" text-anchor="middle" font-size="28" fill="#0D0D10">Отменить подписку</text>
+</svg>
